@@ -1,0 +1,155 @@
+[gd_scene format=3 uid="uid://g0froas0s6r7"]
+
+[ext_resource type="Script" uid="uid://drr3olua2kqe4" path="res://code/loading.gd" id="1_5gm8r"]
+[ext_resource type="Texture2D" uid="uid://cbe2gwbq8mixn" path="res://pics/entity/fatass.png" id="1_5jylu"]
+
+[sub_resource type="Animation" id="Animation_5gm8r"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("back/fattass:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1072, 568)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("back/fattass:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("back/fattass:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_5jylu"]
+resource_name = "jump"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("back/fattass:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4, 0.43333334, 0.8, 1),
+"transitions": PackedFloat32Array(0.6830208, 0.9659387, 2.639022, 0.63728184, 0.4506263),
+"update": 0,
+"values": [Vector2(1072, 568), Vector2(1072, 450), Vector2(1072, 450), Vector2(1072, 568), Vector2(1072, 568)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("back/fattass:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.4, 0.43333334, 0.8000001, 1),
+"transitions": PackedFloat32Array(0.6830208, 0.9659387, 2.639022, 0.63728184, 0.4506263),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.7, 1), Vector2(0.7, 1), Vector2(1.4, 0.875), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("back/fattass:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.39999998, 0.4333333, 0.8, 1),
+"transitions": PackedFloat32Array(0.6830208, 0.9659387, 2.639022, 0.63728184, 0.4506263),
+"update": 0,
+"values": [0.0, 0.0, 0.0, 0.0, 0.0]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.7),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"play_sfx"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5gm8r"]
+_data = {
+&"RESET": SubResource("Animation_5gm8r"),
+&"jump": SubResource("Animation_5jylu")
+}
+
+[node name="loading" type="Control" unique_id=503357751]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5gm8r")
+
+[node name="back" type="ColorRect" parent="." unique_id=152465173]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="fattass" type="TextureRect" parent="back" unique_id=1123745792]
+visible = false
+clip_children = 1
+clip_contents = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -80.0
+offset_top = -80.0
+offset_bottom = 0.0020141602
+grow_horizontal = 0
+grow_vertical = 0
+offset_transform_enabled = true
+offset_transform_position_ratio = Vector2(-1, -1)
+offset_transform_visual_only = false
+texture = ExtResource("1_5jylu")
+expand_mode = 1
+flip_h = true
+
+[node name="white" type="ColorRect" parent="back/fattass" unique_id=1408738778]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(40, 40)
+
+[node name="animation_player" type="AnimationPlayer" parent="." unique_id=1937202545]
+libraries/ = SubResource("AnimationLibrary_5gm8r")

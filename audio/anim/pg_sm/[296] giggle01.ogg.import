@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bx08nn3yhb5kc"
+path="res://.godot/imported/[296] giggle01.ogg-41a6d2401de1c1c6dac67fb4797799ba.oggvorbisstr"
+
+[deps]
+
+source_file="res://audio/anim/pg_sm/[296] giggle01.ogg"
+dest_files=["res://.godot/imported/[296] giggle01.ogg-41a6d2401de1c1c6dac67fb4797799ba.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

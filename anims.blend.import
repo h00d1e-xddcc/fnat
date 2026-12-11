@@ -40,6 +40,18 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={
+"materials": {
+"color_pallete": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/materials/color_pallete.tres",
+"use_external/path": "uid://dx1glvanqu83s"
+},
+"faces": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/materials/faces.tres",
+"use_external/path": "uid://b6boaj66aw4og"
+}
+},
 "meshes": {
 "anims_akita": {
 "generate/lightmap_uv": 0,
@@ -122,24 +134,6 @@ _subresources={
 "save_to_file/fallback_path": "res://prefabs/mesh/anims_gguitar.res",
 "save_to_file/path": "uid://dkgavawdpd8im"
 },
-"anims_ghatsune": {
-"generate/lightmap_uv": 0,
-"generate/lods": 0,
-"generate/shadow_meshes": 0,
-"lods/normal_merge_angle": 20.0,
-"save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://prefabs/mesh/anims_ghatsune.res",
-"save_to_file/path": "uid://8it1hrhesby1"
-},
-"anims_ghatsune_acc": {
-"generate/lightmap_uv": 0,
-"generate/lods": 0,
-"generate/shadow_meshes": 0,
-"lods/normal_merge_angle": 20.0,
-"save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://prefabs/mesh/anims_ghatsune_acc.res",
-"save_to_file/path": "uid://gvuitx70oyxl"
-},
 "anims_guitar": {
 "generate/lightmap_uv": 0,
 "generate/lods": 0,
@@ -148,15 +142,6 @@ _subresources={
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://prefabs/mesh/anims_guitar.res",
 "save_to_file/path": "uid://b3xrd35vy0n8r"
-},
-"anims_gumi": {
-"generate/lightmap_uv": 0,
-"generate/lods": 0,
-"generate/shadow_meshes": 0,
-"lods/normal_merge_angle": 20.0,
-"save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://prefabs/mesh/anims_gumi.res",
-"save_to_file/path": "uid://cbpn6nq6ngv3g"
 },
 "anims_h_bocchi": {
 "generate/lightmap_uv": 0,
@@ -239,23 +224,32 @@ _subresources={
 "save_to_file/fallback_path": "res://prefabs/mesh/anims_kasane_acc.res",
 "save_to_file/path": "uid://nxw4j4fmrhej"
 },
-"anims_nkasane": {
+"anims_megapoid": {
 "generate/lightmap_uv": 0,
 "generate/lods": 0,
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://prefabs/mesh/anims_nkasane.res",
-"save_to_file/path": "uid://c2wqhyvutu28v"
+"save_to_file/fallback_path": "res://prefabs/mesh/anims_megapoid.res",
+"save_to_file/path": "uid://703k6pwaa63i"
 },
-"anims_nkasane_acc": {
+"anims_nightmare": {
 "generate/lightmap_uv": 0,
 "generate/lods": 0,
 "generate/shadow_meshes": 0,
 "lods/normal_merge_angle": 20.0,
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://prefabs/mesh/anims_nkasane_acc.res",
-"save_to_file/path": "uid://dysjflp5wxnm8"
+"save_to_file/fallback_path": "res://prefabs/mesh/anims_nightmare.res",
+"save_to_file/path": "uid://ml7hjhd5osr7"
+},
+"anims_nightmare_acc": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://prefabs/mesh/anims_nightmare_acc.res",
+"save_to_file/path": "uid://cvmhswqcovtkk"
 },
 "anims_noteboot": {
 "generate/lightmap_uv": 0,
@@ -265,6 +259,24 @@ _subresources={
 "save_to_file/enabled": true,
 "save_to_file/fallback_path": "res://prefabs/mesh/anims_noteboot.res",
 "save_to_file/path": "uid://dp8fbxl7isuun"
+},
+"anims_phantom": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://prefabs/mesh/anims_phantom.res",
+"save_to_file/path": "uid://b1nddmdueijx0"
+},
+"anims_phantom_acc": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://prefabs/mesh/anims_phantom_acc.res",
+"save_to_file/path": "uid://cytm0vw33f6qr"
 },
 "anims_rin": {
 "generate/lightmap_uv": 0,
@@ -306,9 +318,9 @@ _subresources={
 }
 blender/nodes/visible=0
 blender/nodes/active_collection_only=false
-blender/nodes/punctual_lights=true
-blender/nodes/cameras=true
-blender/nodes/custom_properties=true
+blender/nodes/punctual_lights=false
+blender/nodes/cameras=false
+blender/nodes/custom_properties=false
 blender/nodes/modifiers=1
 blender/meshes/vertex_colors=1
 blender/meshes/uvs=true

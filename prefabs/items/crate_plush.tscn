@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bhfwlb08n12fs"]
 
 [ext_resource type="ArrayMesh" uid="uid://67cj030yas61" path="res://prefabs/mesh/fnat_crate.res" id="1_qmvy0"]
-[ext_resource type="Texture2D" uid="uid://k20ogg44uftv" path="res://pics/pc/plush.png" id="2_nqles"]
+[ext_resource type="Texture2D" uid="uid://k20ogg44uftv" path="res://pics/_pc/plush.png" id="2_nqles"]
 
 [node name="crate_plush" type="MeshInstance3D" unique_id=1665816379]
 mesh = ExtResource("1_qmvy0")

@@ -1,0 +1,1162 @@
+[gd_scene format=3 uid="uid://dvham3lbhc8l7"]
+
+[ext_resource type="Script" uid="uid://qk4i3mkwhmfd" path="res://code/button.gd" id="1_ftxsh"]
+[ext_resource type="Texture2D" uid="uid://cbe2gwbq8mixn" path="res://pics/entity/fatass.png" id="1_lqlv4"]
+[ext_resource type="Script" uid="uid://drr3olua2kqe4" path="res://code/loading.gd" id="1_w3m1i"]
+[ext_resource type="AudioStream" uid="uid://hjhm4q7qh0bp" path="res://audio/ambient/long/credits.ogg" id="4_jch6i"]
+[ext_resource type="Texture2D" uid="uid://dnxxyw8cyw8nd" path="res://pics/authors/scott.webp" id="4_skb5w"]
+[ext_resource type="Texture2D" uid="uid://dpafp1sk5kyd8" path="res://pics/authors/godot.png" id="5_4pibw"]
+[ext_resource type="Texture2D" uid="uid://c838h7bb1k20e" path="res://pics/entity/fready.png" id="5_pa8e7"]
+[ext_resource type="Texture2D" uid="uid://g8dje47f3861" path="res://pics/authors/Blender.png" id="6_5mvrl"]
+[ext_resource type="Texture2D" uid="uid://criem8h484yys" path="res://pics/authors/obsidian.svg" id="7_canhn"]
+[ext_resource type="Texture2D" uid="uid://cs8ialmd2qi0s" path="res://pics/authors/aseprite.webp" id="7_ducq5"]
+[ext_resource type="Texture2D" uid="uid://du1erv81l1rg1" path="res://pics/authors/CodeMan38.png" id="8_cyfus"]
+[ext_resource type="Texture2D" uid="uid://ccik5be2wnst6" path="res://pics/authors/gpl.svg" id="8_vunpb"]
+[ext_resource type="Texture2D" uid="uid://ie5gxton6oi5" path="res://pics/authors/GlassBrick.png" id="9_pa8e7"]
+[ext_resource type="Texture2D" uid="uid://dkopme3xfqfx1" path="res://pics/authors/TheViDuelity.jpg" id="11_ducq5"]
+[ext_resource type="Texture2D" uid="uid://ccdf2cwc5jleq" path="res://pics/authors/Jingli!.jpg" id="12_22jrk"]
+[ext_resource type="Texture2D" uid="uid://d2hd631j7lefc" path="res://pics/authors/DrMagexy.jpg" id="13_b7k1d"]
+[ext_resource type="Texture2D" uid="uid://c6on8wn2itehv" path="res://pics/authors/h00d1e_xd.png" id="14_uce1q"]
+[ext_resource type="Texture2D" uid="uid://hvn1vhxpde8h" path="res://pics/icon.svg" id="17_22jrk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u4gus"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_lqlv4"]
+font_size = 24
+
+[node name="thanks" type="Control" unique_id=623979551 node_paths=PackedStringArray("panel")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_w3m1i")
+type = 4
+panel = NodePath("back/panel")
+
+[node name="back" type="ColorRect" parent="." unique_id=1387180248]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="panel" type="Panel" parent="back" unique_id=765821139]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -351.0
+offset_top = 528.0
+offset_right = 349.0
+offset_bottom = 1799.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_u4gus")
+
+[node name="t_logo" type="Label" parent="back/panel" unique_id=939788507]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_right = -350.0
+offset_bottom = 16.0
+grow_horizontal = 2
+scale = Vector2(2, 2)
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 15)
+text = "t_logo"
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="texture_rect" type="TextureRect" parent="back/panel/t_logo" unique_id=1656910304]
+layout_mode = 0
+offset_left = -64.5
+offset_top = 4.5
+offset_right = -10.0
+offset_bottom = 61.5
+texture = ExtResource("1_lqlv4")
+expand_mode = 1
+
+[node name="texture_rect2" type="TextureRect" parent="back/panel/t_logo" unique_id=406514779]
+layout_mode = 0
+offset_left = 251.5
+offset_top = -48.0
+offset_right = 306.0
+offset_bottom = 9.0
+texture = ExtResource("1_lqlv4")
+expand_mode = 1
+flip_h = true
+
+[node name="scott" type="TextureRect" parent="back/panel/t_logo" unique_id=1440981016]
+layout_mode = 0
+offset_left = 337.0
+offset_top = 68.0
+offset_right = 425.5
+offset_bottom = 153.0
+texture = ExtResource("4_skb5w")
+expand_mode = 1
+flip_h = true
+
+[node name="scott_2" type="TextureRect" parent="back/panel/t_logo" unique_id=1914522662]
+layout_mode = 0
+offset_left = -47.0
+offset_top = 68.0
+offset_right = 4.5
+offset_bottom = 128.5
+texture = ExtResource("5_pa8e7")
+expand_mode = 1
+
+[node name="godot" type="TextureRect" parent="back/panel/t_logo" unique_id=13641898]
+layout_mode = 0
+offset_left = -102.5
+offset_top = 160.0
+offset_right = 31.0
+offset_bottom = 216.0
+texture = ExtResource("5_4pibw")
+expand_mode = 1
+
+[node name="aseprite" type="TextureRect" parent="back/panel/t_logo" unique_id=498600752]
+layout_mode = 0
+offset_left = 351.5
+offset_top = 155.5
+offset_right = 388.5
+offset_bottom = 189.0
+texture = ExtResource("7_ducq5")
+expand_mode = 1
+
+[node name="blender" type="TextureRect" parent="back/panel/t_logo" unique_id=1467114851]
+layout_mode = 0
+offset_left = -102.5
+offset_top = 207.5
+offset_right = 31.0
+offset_bottom = 249.5
+texture = ExtResource("6_5mvrl")
+expand_mode = 1
+
+[node name="gpl" type="TextureRect" parent="back/panel/t_logo" unique_id=1055113500]
+layout_mode = 0
+offset_left = 298.0
+offset_top = 185.5
+offset_right = 431.5
+offset_bottom = 291.0
+texture = ExtResource("8_vunpb")
+expand_mode = 1
+
+[node name="obsidian" type="TextureRect" parent="back/panel/t_logo" unique_id=1971958719]
+layout_mode = 0
+offset_left = 316.5
+offset_top = 189.0
+offset_right = 447.5
+offset_bottom = 216.0
+texture = ExtResource("7_canhn")
+expand_mode = 1
+
+[node name="curties" type="TextureRect" parent="back/panel/t_logo" unique_id=1298645502]
+layout_mode = 0
+offset_left = -56.5
+offset_top = 542.5
+offset_right = 9.0
+offset_bottom = 605.0
+texture = ExtResource("1_lqlv4")
+expand_mode = 1
+
+[node name="h00d1e_xd" type="TextureRect" parent="back/panel/t_logo" unique_id=612300932]
+layout_mode = 0
+offset_left = 383.5
+offset_top = 744.5
+offset_right = 449.0
+offset_bottom = 807.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+flip_h = true
+
+[node name="h00d1e_xd_2" type="TextureRect" parent="back/panel/t_logo" unique_id=1217128911]
+layout_mode = 0
+offset_left = 400.5
+offset_top = 782.5
+offset_right = 466.0
+offset_bottom = 845.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+flip_h = true
+
+[node name="h00d1e_xd_3" type="TextureRect" parent="back/panel/t_logo" unique_id=46377733]
+layout_mode = 0
+offset_left = 383.5
+offset_top = 880.0
+offset_right = 449.0
+offset_bottom = 942.5
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+flip_h = true
+
+[node name="h00d1e_xd_14" type="TextureRect" parent="back/panel/t_logo" unique_id=1685494164]
+layout_mode = 0
+offset_left = 372.0
+offset_top = 817.5
+offset_right = 437.5
+offset_bottom = 880.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+flip_h = true
+
+[node name="h00d1e_xd_15" type="TextureRect" parent="back/panel/t_logo" unique_id=1061121843]
+layout_mode = 0
+offset_left = 337.0
+offset_top = 863.5
+offset_right = 402.5
+offset_bottom = 926.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+flip_h = true
+
+[node name="h00d1e_xd_16" type="TextureRect" parent="back/panel/t_logo" unique_id=104654607]
+layout_mode = 0
+offset_left = 364.0
+offset_top = 940.5
+offset_right = 429.5
+offset_bottom = 1003.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+flip_h = true
+
+[node name="h00d1e_xd_17" type="TextureRect" parent="back/panel/t_logo" unique_id=1286321157]
+layout_mode = 0
+offset_left = 350.0
+offset_top = 1021.5
+offset_right = 415.5
+offset_bottom = 1084.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+flip_h = true
+
+[node name="h00d1e_xd_4" type="TextureRect" parent="back/panel/t_logo" unique_id=1962005134]
+layout_mode = 0
+offset_left = 402.5
+offset_top = 926.0
+offset_right = 468.0
+offset_bottom = 988.5
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+flip_h = true
+
+[node name="h00d1e_xd_5" type="TextureRect" parent="back/panel/t_logo" unique_id=1825918208]
+layout_mode = 0
+offset_left = 400.5
+offset_top = 1021.5
+offset_right = 466.0
+offset_bottom = 1084.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+flip_h = true
+
+[node name="h00d1e_xd_6" type="TextureRect" parent="back/panel/t_logo" unique_id=409710715]
+layout_mode = 0
+offset_left = 400.5
+offset_top = 1075.5
+offset_right = 466.0
+offset_bottom = 1138.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+flip_h = true
+
+[node name="h00d1e_xd_7" type="TextureRect" parent="back/panel/t_logo" unique_id=1287772763]
+layout_mode = 0
+offset_left = -112.5
+offset_top = 763.5
+offset_right = -47.0
+offset_bottom = 826.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+
+[node name="h00d1e_xd_8" type="TextureRect" parent="back/panel/t_logo" unique_id=903143736]
+layout_mode = 0
+offset_left = -78.5
+offset_top = 826.0
+offset_right = -13.0
+offset_bottom = 888.5
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+
+[node name="h00d1e_xd_9" type="TextureRect" parent="back/panel/t_logo" unique_id=752239207]
+layout_mode = 0
+offset_left = -102.5
+offset_top = 898.5
+offset_right = -37.0
+offset_bottom = 961.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+
+[node name="h00d1e_xd_10" type="TextureRect" parent="back/panel/t_logo" unique_id=543522829]
+layout_mode = 0
+offset_left = -78.5
+offset_top = 925.5
+offset_right = -13.0
+offset_bottom = 988.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+
+[node name="h00d1e_xd_11" type="TextureRect" parent="back/panel/t_logo" unique_id=605148033]
+layout_mode = 0
+offset_left = -37.0
+offset_top = 967.5
+offset_right = 28.5
+offset_bottom = 1030.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+
+[node name="h00d1e_xd_18" type="TextureRect" parent="back/panel/t_logo" unique_id=1644239833]
+layout_mode = 0
+offset_left = -47.0
+offset_top = 871.5
+offset_right = 18.5
+offset_bottom = 934.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+
+[node name="h00d1e_xd_13" type="TextureRect" parent="back/panel/t_logo" unique_id=755045853]
+layout_mode = 0
+offset_left = -102.5
+offset_top = 988.0
+offset_right = -37.0
+offset_bottom = 1050.5
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+
+[node name="h00d1e_xd_12" type="TextureRect" parent="back/panel/t_logo" unique_id=2104918015]
+layout_mode = 0
+offset_left = -78.5
+offset_top = 1033.5
+offset_right = -13.0
+offset_bottom = 1096.0
+texture = ExtResource("14_uce1q")
+expand_mode = 1
+
+[node name="grid" type="GridContainer" parent="back/panel" unique_id=1740336943]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -350.0
+offset_top = 175.0
+offset_right = 350.0
+offset_bottom = 3166.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/v_separation = 30
+
+[node name="t_idea" type="Label" parent="back/panel/grid" unique_id=1647673357]
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_idea"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_utau" type="Label" parent="back/panel/grid" unique_id=1043220964]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_utau"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_godot" type="Label" parent="back/panel/grid" unique_id=613124160]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_godot"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_blender" type="Label" parent="back/panel/grid" unique_id=1144635403]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_blender"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_obsidian" type="Label" parent="back/panel/grid" unique_id=1665176644]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_obsidian"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_aseprite" type="Label" parent="back/panel/grid" unique_id=240594634]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_aseprite"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_gpl" type="Label" parent="back/panel/grid" unique_id=1058549611]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_gpl"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_gmo" type="Label" parent="back/panel/grid" unique_id=1030088939]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_gmo"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_publisher" type="Label" parent="back/panel/grid" unique_id=747651214]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_publisher"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="------" type="Label" parent="back/panel/grid" unique_id=1520302995]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": false
+}
+
+[node name="t_use" type="Label" parent="back/panel/grid" unique_id=337258857]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_use"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_font" type="Label" parent="back/panel/grid" unique_id=1638302163]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_font"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="codeman38" type="TextureRect" parent="back/panel/grid/t_font" unique_id=1179923893]
+layout_mode = 0
+offset_left = 791.0
+offset_top = -21.0
+offset_right = 916.0
+offset_bottom = 104.0
+texture = ExtResource("8_cyfus")
+expand_mode = 1
+
+[node name="t_scene" type="Label" parent="back/panel/grid" unique_id=33994027]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_scene"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="glassbrick" type="TextureRect" parent="back/panel/grid/t_scene" unique_id=156147616]
+layout_mode = 0
+offset_left = -149.0
+offset_top = -90.0
+offset_right = -24.0
+offset_bottom = 35.0
+texture = ExtResource("9_pa8e7")
+expand_mode = 1
+
+[node name="t_vi" type="Label" parent="back/panel/grid" unique_id=520194638]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_vi"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="viduelity" type="TextureRect" parent="back/panel/grid/t_vi" unique_id=71896781]
+layout_mode = 0
+offset_left = 782.0
+offset_right = 907.0
+offset_bottom = 125.0
+texture = ExtResource("11_ducq5")
+expand_mode = 1
+
+[node name="t_jungli" type="Label" parent="back/panel/grid" unique_id=504637046]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_jungli"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="jungli" type="TextureRect" parent="back/panel/grid/t_jungli" unique_id=1934206155]
+layout_mode = 0
+offset_left = 644.0
+offset_top = -162.0
+offset_right = 769.0
+offset_bottom = -37.0
+texture = ExtResource("12_22jrk")
+expand_mode = 1
+
+[node name="--------" type="Label" parent="back/panel/grid" unique_id=1618750279]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": false
+}
+
+[node name="t_testers" type="Label" parent="back/panel/grid" unique_id=340947920]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_testers"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_curties" type="Label" parent="back/panel/grid" unique_id=792101751]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_curties"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="curties" type="TextureRect" parent="back/panel/grid/t_curties" unique_id=595933883]
+layout_mode = 0
+offset_left = -113.0
+offset_top = -30.0
+offset_right = 12.0
+offset_bottom = 95.0
+texture = ExtResource("17_22jrk")
+expand_mode = 1
+
+[node name="t_magexy" type="Label" parent="back/panel/grid" unique_id=1233045586]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_magexy"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="drmagexy" type="TextureRect" parent="back/panel/grid/t_magexy" unique_id=1112942316]
+layout_mode = 0
+offset_left = 731.0
+offset_top = -106.0
+offset_right = 856.0
+offset_bottom = 19.0
+texture = ExtResource("13_b7k1d")
+expand_mode = 1
+
+[node name="---" type="Label" parent="back/panel/grid" unique_id=131767798]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": false
+}
+
+[node name="t_work" type="Label" parent="back/panel/grid" unique_id=1475997269]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_work"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_author" type="Label" parent="back/panel/grid" unique_id=518995893]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_author"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_narrator" type="Label" parent="back/panel/grid" unique_id=2056153987]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_author"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_programmer" type="Label" parent="back/panel/grid" unique_id=717558669]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_programmer"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_concept" type="Label" parent="back/panel/grid" unique_id=2040642538]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_concept"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_russian" type="Label" parent="back/panel/grid" unique_id=1550153853]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_russian"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_american" type="Label" parent="back/panel/grid" unique_id=1242067857]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_american"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_3d" type="Label" parent="back/panel/grid" unique_id=891570926]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_3d"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_2d" type="Label" parent="back/panel/grid" unique_id=544677546]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_2d"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_texture" type="Label" parent="back/panel/grid" unique_id=1376715744]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_texture"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_founder" type="Label" parent="back/panel/grid" unique_id=610249773]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_founder"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_animator" type="Label" parent="back/panel/grid" unique_id=415740379]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_animator"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_sound" type="Label" parent="back/panel/grid" unique_id=428376473]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_sound"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_producer" type="Label" parent="back/panel/grid" unique_id=256083138]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_producer"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_scram" type="Label" parent="back/panel/grid" unique_id=2063626221]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_scram"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_level" type="Label" parent="back/panel/grid" unique_id=418306711]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_level"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_lead" type="Label" parent="back/panel/grid" unique_id=970234006]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_lead"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="--" type="Label" parent="back/panel/grid" unique_id=1290645135]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": false
+}
+
+[node name="t_sfx" type="Label" parent="back/panel/grid" unique_id=953734262]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_sfx"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_vfx" type="Label" parent="back/panel/grid" unique_id=2129310759]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_vfx"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="t_dmca" type="Label" parent="back/panel/grid" unique_id=1642344993]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_dmca"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="----" type="Label" parent="back/panel/grid" unique_id=983337987]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": false
+}
+
+[node name="t_end" type="Label" parent="back/panel/grid" unique_id=1089991988]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+offset_transform_position = Vector2(0, 15)
+text = "t_end"
+label_settings = SubResource("LabelSettings_lqlv4")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("1_ftxsh")
+button = 2
+nbt = {
+&"hover": false,
+&"input": false,
+&"trans": true
+}
+
+[node name="ambient" type="AudioStreamPlayer" parent="." unique_id=1878685859]
+stream = ExtResource("4_jch6i")

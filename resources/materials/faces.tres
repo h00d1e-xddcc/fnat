@@ -1,6 +1,6 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://b6boaj66aw4og"]
 
-[ext_resource type="Texture2D" uid="uid://6u405pomfaan" path="res://prefabs/misc/faces.png" id="1_wpce0"]
+[ext_resource type="Texture2D" uid="uid://vdma4050mop6" path="res://pics/faces.png" id="1_wpce0"]
 
 [sub_resource type="Shader" id="Shader_wpce0"]
 code = "// NOTE: Shader automatically converted from Godot Engine 4.7.2.stable's StandardMaterial3D.
@@ -9,7 +9,7 @@ shader_type spatial;
 render_mode blend_mix, depth_draw_opaque, diffuse_burley, specular_schlick_ggx, cull_disabled;
 
 instance uniform vec4 f_coloring : source_color = vec4(1.0, 1.0, 1.0, 1.0);
-instance uniform vec2 uv_off = vec2(0, -0.375);
+instance uniform vec2 uv_off = vec2(0, 0);
 instance uniform float f_tint : hint_range(0.0, 1.0) = 1;
 
 uniform vec4 albedo : source_color;

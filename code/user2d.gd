@@ -13,10 +13,10 @@ class_name fnat_user2d
 
 func _physics_process(_delta: float) -> void:
 	if dialog.visible == false :
-		var direction = Input.get_vector("left", "right", "up", "down")
+		var direction = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
 
-		if Input.is_action_just_pressed("left") : get_node("default").scale.x = 2.4
-		if Input.is_action_just_pressed("right") : get_node("default").scale.x = -2.4
+		if Input.is_action_just_pressed("ui_left") : get_node("default").scale.x = 2.4
+		if Input.is_action_just_pressed("ui_right") : get_node("default").scale.x = -2.4
 
 		velocity = direction * speed
 		move_and_slide()

@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://brxf0fwei5tlf"]
+
+[ext_resource type="PackedScene" uid="uid://dyvh6r7wneo3b" path="res://prefabs/tile_white.tscn" id="2_w5fjl"]
+[ext_resource type="PackedScene" uid="uid://cowv0gi8i1c51" path="res://prefabs/tile_red.tscn" id="3_w5fjl"]
+[ext_resource type="PackedScene" uid="uid://cp6uyv48fdo6p" path="res://prefabs/maps/graybox.tscn" id="3_x573x"]
+
+[node name="floor" type="Node3D" unique_id=1593841677]
+
+[node name="tile" parent="." unique_id=1886201623 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(2.5, 0, 0, 0, 1, 0, 0, 0, 5, -9, 0, -25.5)
+
+[node name="tile_11" parent="." unique_id=2071796579 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(4, 0, 0, 0, 1, 0, 0, 0, 7.75, -17, 0, -25.5)
+
+[node name="tile_12" parent="." unique_id=956276965 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(8.75, 0, 0, 0, 1, 0, 0, 0, 3.25, -27, 0, -7.5)
+
+[node name="tile_13" parent="." unique_id=1289897943 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(4.25, 0, 0, 0, 1, 0, 0, 0, 6.25, -30, 0, -1.5)
+
+[node name="tile_14" parent="." unique_id=1024538185 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(2.75, 0, 0, 0, 1, 0, 0, 0, 5, -27, 0, 13.5)
+
+[node name="tile_15" parent="." unique_id=126781445 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(5.5, 8.742278e-08, 0, -4.808253e-07, 1, 0, 0, 0, -3.25, -21.5, 0, 23.5)
+
+[node name="tile_2" parent="." unique_id=1779015212 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(2.5, 0, 0, 0, 1, 0, 0, 0, 5.25, -0.5, 0, -25.5)
+
+[node name="tile_3" parent="." unique_id=208714550 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(3.25, 0, 0, 0, 1, 0, 0, 0, 3.75, 5, 0, -22.5)
+
+[node name="tile_4" parent="." unique_id=227048440 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(-3.25, 0, 0, 0, 1, 0, 0, 0, 4.75, 18, 0, -19.5)
+
+[node name="tile_6" parent="." unique_id=1419838207 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(-5.25, 1.3200472e-14, -3.934025e-07, 0, 1, 6.794811e-07, 4.5896957e-07, 1.509958e-07, -4.5, 15, 0, 3.5)
+
+[node name="tile_7" parent="." unique_id=143602073 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 6.5, -5.5, 0, -5.5)
+
+[node name="tile_9" parent="." unique_id=583015108 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(3, 0, 0, 0, 1, 0, 0, 0, 8, -5, 0, 7.5)
+
+[node name="tile_10" parent="." unique_id=915192359 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(5.25, 0, 0, 0, 1, 0, 0, 0, 6, 4.5, 0, 11)
+
+[node name="tile_8" parent="." unique_id=2068051329 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(6.25, 0, 0, 0, 1, 0, 0, 0, 6.75, -17.5, 0, 3.5)
+
+[node name="tile_5" parent="." unique_id=185292192 instance=ExtResource("2_w5fjl")]
+transform = Transform3D(-3.25, 0, 0, 0, 1, 0, 0, 0, 2.985, 18, 0, -8.5)
+
+[node name="tile_16" parent="." unique_id=1041303823 instance=ExtResource("3_w5fjl")]
+transform = Transform3D(1.75, 0, 0, 0, 1, 0, 0, 0, 5, -4, 0, -25)
+
+[node name="tile_17" parent="." unique_id=224775761 instance=ExtResource("3_w5fjl")]
+transform = Transform3D(10.25, 0, 0, 0, 1, 0, 0, 0, 2, -9, 0, -15)
+
+[node name="tile_18" parent="." unique_id=1086985528 instance=ExtResource("3_w5fjl")]
+transform = Transform3D(1.75, 0, 0, 0, 1, 0, 0, 0, 2.75, 8, 0, -11)
+
+[node name="tile_22" parent="." unique_id=1962503094 instance=ExtResource("3_w5fjl")]
+transform = Transform3D(1.75, 0, 0, 0, 1, 0, 0, 0, 8, 1, 0, 7)
+
+[node name="tile_23" parent="." unique_id=1793147408 instance=ExtResource("3_w5fjl")]
+transform = Transform3D(5.5, 0, 0, 0, 1, 0, 0, 0, 2, 4, 0, 7)
+
+[node name="tile_19" parent="." unique_id=1527955593 instance=ExtResource("3_w5fjl")]
+transform = Transform3D(1.75, 0, 0, 0, 1, 0, 0, 0, 7, -9, 0, -11)
+
+[node name="tile_20" parent="." unique_id=1723357448 instance=ExtResource("3_w5fjl")]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 9, -21.5, 0, -1)
+
+[node name="tile_21" parent="." unique_id=742033197 instance=ExtResource("3_w5fjl")]
+transform = Transform3D(4.5, 0, 0, 0, 1, 0, 0, 0, 2, -18, 0, -1)
+
+[node name="graybox" parent="." unique_id=220097242 instance=ExtResource("3_x573x")]

@@ -1,0 +1,16 @@
+[remap]
+
+importer="texture_gif"
+importer_version=2
+type="GIFTexture"
+uid="uid://bv7lcsfvhfvgu"
+path="res://.godot/imported/bon.gif-10e858ccf661eb7e223297c80ec3a2ef.res"
+
+[deps]
+
+source_file="res://pics/screamers/bon.gif"
+dest_files=["res://.godot/imported/bon.gif-10e858ccf661eb7e223297c80ec3a2ef.res"]
+
+[params]
+
+storage/compress=true

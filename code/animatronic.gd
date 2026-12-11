@@ -23,13 +23,13 @@ enum behavior_type {DIFF, TIME, DEMO}
 
 @export var pose_default : Array[String]
 @export var pose_hunting : Array[String]
-@export var cosmetics : Array[fnat_cosmetic_item]
+#@export var cosmetics : Array[fnat_cosmetic_item]
 
 @export var face_default : Array[String]
 @export var face_hunting : Array[String]
 @export var face_scream : String
 
-@export var accs : Dictionary[int, fnat_cosmetic_item]
+#@export var accs : Dictionary[int, fnat_cosmetic_item]
 @export var accs_slots : Dictionary[int, MeshInstance3D]
 
 # animation_array
@@ -97,7 +97,7 @@ func jumpscare() :
 		6 : arc.save.night1_deads += 1
 	arc.save_settings()
 	SceneManager.set_title("")
-	SceneManager.change_scene("res://prefabs/misc/main_menu.tscn", {"pattern" : "curtians"}, true)
+	SceneManager.change_scene("res://prefabs/misc/main_menu.tscn")
 
 func move() :
 	var move_to = current_point.get_random()
@@ -274,9 +274,6 @@ func rotate_head() :
 	direction.x = 0
 	get_node("skelet/Skeleton3D").set_bone_pose_rotation(7, quaternion.from_euler(direction))
 
-func friendly_marker(boolean : bool = false) :
-	get_node("fr").visible = boolean
-
 func set_pose(pose : String) :
 	animator.play(pose)
 	if pose.contains("kas") : get_node("fr").visible = true
@@ -290,31 +287,32 @@ func poof() :
 	rotation = current_point.rotation
 
 func model_reload() :
-	var base = preload("res://prefabs/anims/anim_base.tscn").instantiate()
-	add_child(base)
-	mesh_main = MeshInstance3D.new()
-	mesh_acc = MeshInstance3D.new()
-	mesh_face = MeshInstance3D.new()
-
-	$anim.add_child(mesh_main)
-	$anim.add_child(mesh_acc)
-	$anim.add_child(mesh_face)
-
-	mesh_main.mesh = preload("res://prefabs/mesh/anims_kasane.res")
-	mesh_acc.mesh = preload("res://prefabs/mesh/anims_kasane_acc.res")
-	print(mesh_main.skin)
-	mesh_face.mesh = preload("res://prefabs/mesh/anims_face.res")
-
-	animator = $anim/AnimationPlayer
-	animator.play("reference")
+	pass
+	#var base = preload("res://prefabs/anims/anim_base.tscn").instantiate()
+	#add_child(base)
+	#mesh_main = MeshInstance3D.new()
+	#mesh_acc = MeshInstance3D.new()
+	#mesh_face = MeshInstance3D.new()
+#
+	#$anim.add_child(mesh_main)
+	#$anim.add_child(mesh_acc)
+	#$anim.add_child(mesh_face)
+#
+	#mesh_main.mesh = preload("res://prefabs/mesh/anims_kasane.res")
+	#mesh_acc.mesh = preload("res://prefabs/mesh/anims_kasane_acc.res")
+	#print(mesh_main.skin)
+	#mesh_face.mesh = preload("res://prefabs/mesh/anims_face.res")
+#
+	#animator = $anim/AnimationPlayer
+	#animator.play("reference")
 	#match name :
 		
 
 #func reload_accs() :
 	#for i in accs.values() :
+#region new
 
 func _ready() -> void:
-	if name == "kasane" : model_reload()
 	if mood == behavior_type.DEMO : return
 	in_office.connect(jumpscare)
 	set_face()
@@ -336,7 +334,8 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	if is_lock == true or mood == behavior_type.DEMO: return
-	if current_point.flag == "office" :
+	if true :
+	#if current_point.flag == "office" :
 		match name :
 			"chimera" :
 				var last_state = arc.user.state

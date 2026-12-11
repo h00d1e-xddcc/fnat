@@ -8,8 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://bq2dfg3uh5fqi" path="res://prefabs/doorway.tscn" id="6_oqwv8"]
 [ext_resource type="ArrayMesh" uid="uid://n8tsjisrp7xf" path="res://prefabs/mesh/fnat_shelf.res" id="7_l4bs6"]
 [ext_resource type="Material" uid="uid://dx1glvanqu83s" path="res://resources/materials/color_pallete.tres" id="8_y65fd"]
-[ext_resource type="Texture2D" uid="uid://b2j7p2lm4xwvm" path="res://pics/toitel.png" id="9_m00i8"]
-[ext_resource type="Texture2D" uid="uid://cf1wrhcr5ujfy" path="res://pics/symbol-of-woman-icon-5.png" id="10_hlwqs"]
+[ext_resource type="Texture2D" uid="uid://b2j7p2lm4xwvm" path="res://pics/decales/toitel.png" id="9_m00i8"]
+[ext_resource type="Texture2D" uid="uid://cf1wrhcr5ujfy" path="res://pics/decales/symbol-of-woman-icon-5.png" id="10_hlwqs"]
 [ext_resource type="Material" uid="uid://cju1tnaihyves" path="res://resources/materials/solid.tres" id="11_rm107"]
 [ext_resource type="ArrayMesh" uid="uid://cusvo2youtnpv" path="res://prefabs/mesh/fnat_stars_moon_and_sun.res" id="12_yut56"]
 [ext_resource type="ArrayMesh" uid="uid://duo58n23smuy7" path="res://prefabs/mesh/fnat_starts.res" id="13_oda0q"]
@@ -33,9 +33,9 @@
 [ext_resource type="Texture2D" uid="uid://ylxmtdu04mko" path="res://pics/color_pallete.png" id="31_oi2x7"]
 [ext_resource type="ArrayMesh" uid="uid://c1vn3560fii4u" path="res://prefabs/mesh/fnat_carrot.res" id="32_0ta5u"]
 [ext_resource type="PackedScene" uid="uid://04flvdieg5g2" path="res://prefabs/items/sign.tscn" id="33_jdl0f"]
-[ext_resource type="Texture2D" uid="uid://d1w6e2mhrneex" path="res://pics/Unnamed.png" id="34_oy7em"]
+[ext_resource type="Texture2D" uid="uid://d1w6e2mhrneex" path="res://pics/paints/2793.png" id="34_oy7em"]
 [ext_resource type="ArrayMesh" uid="uid://chv84jgxv6kvn" path="res://prefabs/mesh/fnat_cube.res" id="35_kkwoc"]
-[ext_resource type="Texture2D" uid="uid://xgxr28lb8jkb" path="res://pics/vi6.svg" id="36_7pr4e"]
+[ext_resource type="Texture2D" uid="uid://xgxr28lb8jkb" path="res://pics/entity/b6.svg" id="36_7pr4e"]
 [ext_resource type="ArrayMesh" uid="uid://bphfdrc13xm5t" path="res://prefabs/mesh/fnat_crutnain.res" id="37_i50nr"]
 [ext_resource type="ArrayMesh" uid="uid://d2pfqnbbv77rv" path="res://prefabs/mesh/fnat_crutnain_clip.res" id="38_pj8ru"]
 [ext_resource type="ArrayMesh" uid="uid://duoujy3ue4xnf" path="res://prefabs/mesh/fnat_door.res" id="39_jg7k2"]
@@ -44,16 +44,7 @@
 [ext_resource type="PackedScene" uid="uid://dhiqkqfunjo5a" path="res://prefabs/wall_rotated.tscn" id="42_dvog6"]
 [ext_resource type="ArrayMesh" uid="uid://djaakkff4x8o4" path="res://prefabs/mesh/fnat_basket.res" id="43_xb712"]
 [ext_resource type="ArrayMesh" uid="uid://djftaeeb6o5i8" path="res://prefabs/mesh/fnat_keyboard.res" id="44_iofd1"]
-[ext_resource type="Texture2D" uid="uid://g8dje47f3861" path="res://pics/blender.png" id="45_plusf"]
-[ext_resource type="Texture2D" uid="uid://dpafp1sk5kyd8" path="res://pics/godot.png" id="46_thgyg"]
-[ext_resource type="Texture2D" uid="uid://criem8h484yys" path="res://pics/Obsidian Logo - White - zonalogo.com.svg" id="47_r6mo2"]
-[ext_resource type="Texture2D" uid="uid://dnxxyw8cyw8nd" path="res://pics/scott.webp" id="48_qpxo6"]
-[ext_resource type="Texture2D" uid="uid://du1erv81l1rg1" path="res://pics/codeman38.png" id="49_scn8w"]
-[ext_resource type="Texture2D" uid="uid://dkopme3xfqfx1" path="res://pics/cutie.jpg" id="50_mtv70"]
-[ext_resource type="Texture2D" uid="uid://ccdf2cwc5jleq" path="res://pics/cutie2.jpg" id="51_7v2y0"]
-[ext_resource type="Texture2D" uid="uid://cwbtfxym6xhu1" path="res://pics/bit_modding.jpg" id="52_1ksce"]
-[ext_resource type="Texture2D" uid="uid://d2hd631j7lefc" path="res://pics/dr_magexy.jpg" id="53_f8d83"]
-[ext_resource type="Texture2D" uid="uid://ie5gxton6oi5" path="res://pics/glassbrick.png" id="54_lw0qo"]
+[ext_resource type="PackedScene" uid="uid://ygvggjsnuy16" path="res://prefabs/items/board.tscn" id="45_7qfpu"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_oh74g"]
 _surfaces = [{
@@ -455,61 +446,14 @@ shadow_mesh = SubResource("ArrayMesh_iv2is")
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_yh2t5"]
 resource_local_to_scene = true
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_r5co3"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7qfpu"]
 resource_local_to_scene = true
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_vjgqr"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_svbkg"]
 resource_local_to_scene = true
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_l5pmy"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_n3705"]
 resource_local_to_scene = true
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_cmars"]
-_surfaces = [{
-"aabb": AABB(-1.8, 0, -0.09999998, 3.6, 2, 0.099999964),
-"format": 34359742465,
-"index_count": 132,
-"index_data": PackedByteArray("BwAAAAgABwACAAAAAgAJAAAACQAIAAAAAgAHAA0AAgAOAAkAAgANAA4ABAAOAA0ABAAJAA4ABAALAAkABAANAA8ADwALAAQABwAQAA0ADwANABAACAARAAcABwARABAACQALAAwADwAMAAsACQASAAgACQAMABIACAATABEAEgATAAgAEwABABEADAAPABQADwAQABQAEQAKABAAEQABAAoAFAAQAAoAEwADAAEACgABAAMAFAAKAAYADAAUABUAFQAUAAYAEgAMABUAEgAWABMAFgADABMAEgAVABYACgADABcAFgAXAAMACgAFAAYAFQAGAAUACgAXAAUAFgAVAAUAFgAFABcA"),
-"lods": [0.6293438, PackedByteArray("BwAAAAgABwACAAAAAgAJAAAACQAIAAAABAACAAcABAAJAAIACAABAAcACAADAAEABwABAAoACgABAAMABAAHAAoABAALAAkACQALAAwABAAMAAsACQAMAAgABAAKAAYADAAEAAYACgADAAUACAAFAAMACgAFAAYACAAMAAUADAAGAAUA"), 3.0079412, PackedByteArray("AAABAAIAAAADAAEABAAAAAIAAAAFAAMABAAFAAAABgADAAUABQAEAAYABgABAAMABAACAAYAAgABAAYA")],
-"name": "color_pallete",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 24,
-"vertex_data": PackedByteArray("ZmbmvwAAAEDKzMy9vonYv7b72D0Ueky9ZmbmvwAAAADKzMy9vonYvzMz8z8Ueky9ZmbmPwAAAADKzMy9vonYPzMz8z8Ueky9vonYP7b72D0Ueky9ZmbmvwAAAAAAAICyZmbmvwAAAEAAAICyAAAAAAAAAEDKzMy9AAAAALb72D0Ueky9ZmbmPwAAAEDKzMy9ZmbmPwAAAEAAAICyAAAAAAAAAAAAAICyAAAAAAAAAADKzMy9ZmbmPwAAAAAAAICyAAAAALb72D0AAKCzvonYv7b72D0AAKCzAAAAAAAAAEAAAICyvonYvzMz8z8AAKCzvonYP7b72D0AAKCzvonYPzMz8z8AAKCzAAAAADMz8z8AAKCzAAAAADMz8z8Ueky9")
-}]
-blend_shape_mode = 0
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_xxuxl"]
-resource_name = "fnat_Cube"
-_surfaces = [{
-"aabb": AABB(-1.8, 0, -0.09999998, 3.6, 2, 0.099999964),
-"attribute_data": PackedByteArray("AAAgPQAAYD0AACA9AABgPQAAID0AAGA9AAAgPQAAYD0AACA9AABgPQAAID0AAGA9AAAgPQAAYD0AAJA9AABgPQAAkD0AAGA9AACQPQAAYD0AAJA9AABgPQAAID0AAGA9AAAgPQAAYD0AACA9AABgPQAAID0AAGA9AAAgPQAAYD0AACA9AABgPQAAkD0AAGA9AAAgPQAAYD0AACA9AABgPQAAID0AAGA9AAAgPQAAYD0AACA9AABgPQAAID0AAGA9AAAgPQAAYD0AACA9AABgPQAAID0AAGA9AAAgPQAAYD0AACA9AABgPQAAkD0AAGA9"),
-"format": 34359742487,
-"index_count": 132,
-"index_data": PackedByteArray("CwAAAAwACwACAAAAAgANAAAADQAMAAAAAgALABIAAgATAA0AAgASABMABgATABIABgANABMABgAPAA0ABgASABQAFAAPAAYACwAVABIAFAASABUADAAWAAsACwAWABUADQAPABAAFAAQAA8ADQAXAAwADQAQABcAFgAOABUAFAAVABgAGAAVAA4AEAAUABgAFgABAA4AGAAOAAQAGQABABYADAAZABYAFwAZAAwAGQADAAEAGgAYAAQAEAAYABoAFwAQABoAGgAEAAUAFwAbABkAFwAaABsAGwADABkAGwAaAAUAGwAcAAMAGwAFABwAEQAJAB0AEQAIAAkAEQAdAAoAEQAKAAcA"),
-"lods": [0.6293438, PackedByteArray("CwAAAAwACwACAAAAAgANAAAADQAMAAAABgACAAsABgANAAIADAABAAsACwABAA4ABgALAA4ADAADAAEABgAOAAQADAAFAAMABgAPAA0ADAAQAAUAEAAEAAUADQAQAAwAEAAGAAQADQAPABAABgAQAA8AEQAIAAkAEQAJAAoAEQAKAAcA"), 3.0079412, PackedByteArray("AAABAAIAAAADAAEAAgABAAQAAAAFAAMABgACAAQABgAAAAIABQAGAAQABgAFAAAABwAIAAkABwAJAAoA")],
-"material": ExtResource("8_y65fd"),
-"name": "color_pallete",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 30,
-"vertex_data": PackedByteArray("ZmbmvwAAAEDKzMy9vonYv7b72D0Ueky9ZmbmvwAAAADKzMy9vonYvzMz8z8Ueky9vonYP7b72D0Ueky9vonYPzMz8z8Ueky9ZmbmPwAAAADKzMy9vonYP7b72D0Ueky9vonYv7b72D0Ueky9vonYvzMz8z8Ueky9vonYPzMz8z8Ueky9ZmbmvwAAAAAAAICyZmbmvwAAAEAAAICyAAAAAAAAAEDKzMy9AAAAALb72D0Ueky9ZmbmPwAAAEDKzMy9ZmbmPwAAAEAAAICyAAAAALb72D0Ueky9AAAAAAAAAAAAAICyAAAAAAAAAADKzMy9ZmbmPwAAAAAAAICyAAAAALb72D0AAKCzvonYv7b72D0AAKCzAAAAAAAAAEAAAICyvonYP7b72D0AAKCzvonYvzMz8z8AAKCzvonYPzMz8z8AAKCzAAAAADMz8z8AAKCzAAAAADMz8z8Ueky9AAAAADMz8z8Ueky9qipU1f///7+qqqqq////P6oqqir///+/qqpUVf///z9UVaqq////P1RVVFX///8/VNWqKv///79UVaqq////P6qqqqr///8/qqpUVf///z9UVVRV////P1VVVVX///8/VVWpqv///z//v///////v/9//7////8/VNVU1f///7+pqqmq////P/9//7////8//3//P////z//vwAA////v6mqVVX///8//3//v////z+ZmZmZ////P/9//7////8/ZmaZmf///z+ZmWZm////P2ZmZmb///8//3//P////z//f/8/////P/9//z////8/")
-}]
-blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_cmars")
-
-[sub_resource type="Gradient" id="Gradient_jkqr7"]
-colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1)
-
-[sub_resource type="FastNoiseLite" id="FastNoiseLite_pqhnj"]
-noise_type = 4
-fractal_lacunarity = 2.57
-
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_lly0l"]
-width = 348
-height = 191
-noise = SubResource("FastNoiseLite_pqhnj")
-color_ramp = SubResource("Gradient_jkqr7")
 
 [node name="main" type="Node3D" unique_id=764712191]
 
@@ -1610,7 +1554,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -15,
 visible = false
 
 [node name="mesh_instance_3d" parent="door5" index="1" unique_id=991485606]
-material_override = SubResource("ShaderMaterial_r5co3")
+material_override = SubResource("ShaderMaterial_7qfpu")
 
 [node name="door6" parent="." unique_id=686366683 instance=ExtResource("5_biv6w")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -17.6, 0, -1)
@@ -1619,7 +1563,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -17.
 visible = false
 
 [node name="mesh_instance_3d" parent="door6" index="1" unique_id=991485606]
-material_override = SubResource("ShaderMaterial_vjgqr")
+material_override = SubResource("ShaderMaterial_svbkg")
 
 [node name="door7" parent="." unique_id=905515930 instance=ExtResource("5_biv6w")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -22.7, 0, -1)
@@ -1631,7 +1575,7 @@ transform = Transform3D(1, 0, -1.7484555e-07, 0, 1, 0, 1.7484555e-07, 0, 1, -4, 
 visible = false
 
 [node name="mesh_instance_3d" parent="door3" index="1" unique_id=991485606]
-material_override = SubResource("ShaderMaterial_l5pmy")
+material_override = SubResource("ShaderMaterial_n3705")
 
 [node name="door4" parent="." unique_id=251838608 instance=ExtResource("5_biv6w")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -18.6)
@@ -1660,153 +1604,8 @@ mesh = ExtResource("43_xb712")
 transform = Transform3D(1.1489183e-15, 2.6284184e-08, -0.60131204, 0.57288235, 0.18270728, 7.986391e-09, 0.18270728, -0.57288235, -2.5041484e-08, -5.2481217, 2.6347282, -11.158137)
 mesh = ExtResource("44_iofd1")
 
-[node name="board" type="MeshInstance3D" parent="." unique_id=753484181]
+[node name="board" parent="." unique_id=1507523203 instance=ExtResource("45_7qfpu")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.936865, 0.6922945, -21.635517)
-mesh = SubResource("ArrayMesh_xxuxl")
-
-[node name="blender" type="Sprite3D" parent="board" unique_id=1962146661]
-transform = Transform3D(0.09786432, 0, 0, 0, 0.09410031, 0, 0, 0, 0.09410031, 1.0468522, 1.1977583, 0)
-shaded = true
-texture_filter = 0
-texture = ExtResource("45_plusf")
-
-[node name="godot" type="Sprite3D" parent="board" unique_id=1613984995]
-transform = Transform3D(0.03941961, 0, 0, 0, 0.036533467, 0, 0, 0, 0.03653346, 1.0279777, 1.5212493, 0)
-shaded = true
-texture_filter = 0
-texture = ExtResource("46_thgyg")
-
-[node name="godot2" type="Sprite3D" parent="board" unique_id=258026884]
-transform = Transform3D(0.089039885, 0, 0, 0, 0.114044584, 0, 0, 0, 0.082461715, 1.0502856, 0.89917076, 0)
-shaded = true
-texture_filter = 0
-texture = ExtResource("47_r6mo2")
-
-[node name="scott" type="Label3D" parent="board" unique_id=676092034]
-transform = Transform3D(0.36708, 0, 0, 0, 0.36708, 0, 0, 0, 0.36708, -1.2586899, 0.19175494, 0)
-shaded = true
-texture_filter = 0
-text = "Scott Cawthon"
-font = ExtResource("2_vjgqr")
-outline_size = 8
-
-[node name="scott_sprite" type="Sprite3D" parent="board" unique_id=1171357973]
-transform = Transform3D(0.1284087, 0, 0, 0, 0.1284087, 0, 0, 0, 0.12840867, -1.2947811, 0.52497435, 0)
-shaded = true
-texture_filter = 0
-texture = ExtResource("48_qpxo6")
-
-[node name="codeman38" type="Label3D" parent="board" unique_id=119602866]
-transform = Transform3D(0.3087143, 0, 0, 0, 0.3087143, 0, 0, 0, 0.3087143, -0.80178195, 1.2797581, 0)
-shaded = true
-texture_filter = 0
-text = "CodeMan38"
-font = ExtResource("2_vjgqr")
-outline_size = 8
-
-[node name="codeman38_sprite" type="Sprite3D" parent="board" unique_id=1153331]
-transform = Transform3D(0.08235123, 0, 0, 0, 0.08235123, 0, 0, 0, 0.0823512, -0.7892608, 1.5211048, 0)
-shaded = true
-texture_filter = 0
-texture = ExtResource("49_scn8w")
-
-[node name="cutie" type="Label3D" parent="board" unique_id=569249268]
-transform = Transform3D(0.32863224, 0, 0, 0, 0.32863224, 0, 0, 0, 0.32863224, -0.6516545, 0.7401991, 0)
-shaded = true
-texture_filter = 0
-text = "TheViDuelty"
-font = ExtResource("2_vjgqr")
-outline_size = 8
-
-[node name="cutie_sprite" type="Sprite3D" parent="board" unique_id=623735848]
-transform = Transform3D(0.25060457, 0, 0, 0, 0.25060457, 0, 0, 0, 0.25060448, -0.6369263, 1.0346727, 0)
-shaded = true
-texture_filter = 1
-texture = ExtResource("50_mtv70")
-
-[node name="cutie2" type="Label3D" parent="board" unique_id=1254924087]
-transform = Transform3D(0.32863224, 0, 0, 0, 0.32863224, 0, 0, 0, 0.32863224, 0.008988142, 0.6983334, 0)
-shaded = true
-texture_filter = 0
-text = "Jungli!"
-font = ExtResource("2_vjgqr")
-outline_size = 8
-
-[node name="cutie_sprite2" type="Sprite3D" parent="board" unique_id=1214666666]
-transform = Transform3D(0.25060457, 0, 0, 0, 0.25060457, 0, 0, 0, 0.25060448, 0.02371633, 0.99280703, 0)
-shaded = true
-texture_filter = 1
-texture = ExtResource("51_7v2y0")
-
-[node name="bitmodding" type="Label3D" parent="board" unique_id=1874567510]
-transform = Transform3D(0.31154338, 0, 0, 0, 0.31154338, 0, 0, 0, 0.31154338, -0.5386544, 0.23719919, 0)
-shaded = true
-texture_filter = 0
-text = "BitModding"
-font = ExtResource("2_vjgqr")
-outline_size = 8
-
-[node name="bittmoddint_sprite" type="Sprite3D" parent="board" unique_id=685266337]
-transform = Transform3D(0.036337662, 0, 0, 0, 0.036337662, 0, 0, 0, 0.036337648, -0.5239262, 0.4826728, 0)
-shaded = true
-texture_filter = 0
-texture = ExtResource("52_1ksce")
-
-[node name="dr_magexy2" type="Label3D" parent="board" unique_id=586554767]
-transform = Transform3D(0.32527134, 0, 0, 0, 0.32527134, 0, 0, 0, 0.32527134, -1.3358866, 0.8275492, 0)
-shaded = true
-texture_filter = 0
-text = "Dr.Magexy"
-font = ExtResource("2_vjgqr")
-outline_size = 8
-
-[node name="dr_magexy_sprite2" type="Sprite3D" parent="board" unique_id=447415000]
-transform = Transform3D(0.26557744, 0, 0, 0, 0.26557744, 0, 0, 0, 0.26557735, -1.322694, 1.0913224, 0)
-shaded = true
-texture_filter = 0
-texture = ExtResource("53_f8d83")
-
-[node name="glassbrick" type="Label3D" parent="board" unique_id=1816790688]
-transform = Transform3D(0.29163635, 0, 0, 0, 0.29163635, 0, 0, 0, 0.29163635, -1.4361941, 1.4165857, -0.0035824776)
-shaded = true
-texture_filter = 0
-text = "glassbrick"
-font = ExtResource("2_vjgqr")
-outline_size = 8
-
-[node name="glassbrick_sprite" type="Sprite3D" parent="board" unique_id=721958350]
-transform = Transform3D(0.18608704, 0, 0, 0, 0.18608704, 0, 0, 0, 0.186087, -1.4143934, 1.6367311, -0.0024385452)
-shaded = true
-texture_filter = 0
-texture = ExtResource("54_lw0qo")
-
-[node name="godot3" type="Sprite3D" parent="board" unique_id=1720139896]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.007161498, 0.9856031, -0.049591064)
-modulate = Color(0.47007585, 0.47007585, 0.47007585, 1)
-shaded = true
-double_sided = false
-texture_filter = 0
-render_priority = -1
-texture = SubResource("NoiseTexture2D_lly0l")
-
-[node name="thanks" type="Label3D" parent="board" unique_id=223975920]
-transform = Transform3D(0.763, 0, 0, 0, 0.763, 0, 0, 0, 0.763, 0, 1.771384, 0)
-shaded = true
-texture_filter = 0
-text = "Thanks"
-font = ExtResource("2_vjgqr")
-outline_size = 6
-
-[node name="ad" type="Label3D" parent="board" unique_id=727836045]
-transform = Transform3D(0.763, 0, 0, 0, 0.763, 0, 0, 0, 0.763, 0, 1.3987865, 0)
-shaded = true
-texture_filter = 0
-text = "здесь могла
-быть ваша
-реклама"
-font = ExtResource("2_vjgqr")
-font_size = 19
-outline_size = 6
 
 [editable path="estab/fnat_carefuel"]
 [editable path="estab/fnat_carefuel5"]

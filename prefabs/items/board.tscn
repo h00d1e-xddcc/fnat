@@ -1,0 +1,224 @@
+[gd_scene format=4 uid="uid://ygvggjsnuy16"]
+
+[ext_resource type="Material" uid="uid://dx1glvanqu83s" path="res://resources/materials/color_pallete.tres" id="1_ues68"]
+[ext_resource type="Texture2D" uid="uid://g8dje47f3861" path="res://pics/authors/Blender.png" id="2_dd7m5"]
+[ext_resource type="Texture2D" uid="uid://cs8ialmd2qi0s" path="res://pics/authors/aseprite.webp" id="3_7nva4"]
+[ext_resource type="Texture2D" uid="uid://dpafp1sk5kyd8" path="res://pics/authors/godot.png" id="3_mwnuu"]
+[ext_resource type="Texture2D" uid="uid://criem8h484yys" path="res://pics/authors/obsidian.svg" id="4_7nva4"]
+[ext_resource type="Texture2D" uid="uid://c3l7f83hbrpgo" path="res://pics/authors/aseprite_text.webp" id="4_wr78r"]
+[ext_resource type="FontFile" uid="uid://cn2qpv2hkrmvl" path="res://resources/PressStart2P.ttf" id="5_wr78r"]
+[ext_resource type="Texture2D" uid="uid://dnxxyw8cyw8nd" path="res://pics/authors/scott.webp" id="6_idoam"]
+[ext_resource type="Texture2D" uid="uid://du1erv81l1rg1" path="res://pics/authors/CodeMan38.png" id="7_14g0i"]
+[ext_resource type="Texture2D" uid="uid://dkopme3xfqfx1" path="res://pics/authors/TheViDuelity.jpg" id="8_frnbe"]
+[ext_resource type="Texture2D" uid="uid://ccdf2cwc5jleq" path="res://pics/authors/Jingli!.jpg" id="9_ga1d7"]
+[ext_resource type="Texture2D" uid="uid://d2hd631j7lefc" path="res://pics/authors/DrMagexy.jpg" id="11_g4lfq"]
+[ext_resource type="Texture2D" uid="uid://ie5gxton6oi5" path="res://pics/authors/GlassBrick.png" id="12_h4fcm"]
+[ext_resource type="Script" uid="uid://qk4i3mkwhmfd" path="res://code/button.gd" id="13_dd7m5"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_cmars"]
+_surfaces = [{
+"aabb": AABB(-1.8, 0, -0.09999998, 3.6, 2, 0.099999964),
+"format": 34359742465,
+"index_count": 132,
+"index_data": PackedByteArray("BwAAAAgABwACAAAAAgAJAAAACQAIAAAAAgAHAA0AAgAOAAkAAgANAA4ABAAOAA0ABAAJAA4ABAALAAkABAANAA8ADwALAAQABwAQAA0ADwANABAACAARAAcABwARABAACQALAAwADwAMAAsACQASAAgACQAMABIACAATABEAEgATAAgAEwABABEADAAPABQADwAQABQAEQAKABAAEQABAAoAFAAQAAoAEwADAAEACgABAAMAFAAKAAYADAAUABUAFQAUAAYAEgAMABUAEgAWABMAFgADABMAEgAVABYACgADABcAFgAXAAMACgAFAAYAFQAGAAUACgAXAAUAFgAVAAUAFgAFABcA"),
+"lods": [0.6293438, PackedByteArray("BwAAAAgABwACAAAAAgAJAAAACQAIAAAABAACAAcABAAJAAIACAABAAcACAADAAEABwABAAoACgABAAMABAAHAAoABAALAAkACQALAAwABAAMAAsACQAMAAgABAAKAAYADAAEAAYACgADAAUACAAFAAMACgAFAAYACAAMAAUADAAGAAUA"), 3.0079412, PackedByteArray("AAABAAIAAAADAAEABAAAAAIAAAAFAAMABAAFAAAABgADAAUABQAEAAYABgABAAMABAACAAYAAgABAAYA")],
+"name": "color_pallete",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("ZmbmvwAAAEDKzMy9vonYv7b72D0Ueky9ZmbmvwAAAADKzMy9vonYvzMz8z8Ueky9ZmbmPwAAAADKzMy9vonYPzMz8z8Ueky9vonYP7b72D0Ueky9ZmbmvwAAAAAAAICyZmbmvwAAAEAAAICyAAAAAAAAAEDKzMy9AAAAALb72D0Ueky9ZmbmPwAAAEDKzMy9ZmbmPwAAAEAAAICyAAAAAAAAAAAAAICyAAAAAAAAAADKzMy9ZmbmPwAAAAAAAICyAAAAALb72D0AAKCzvonYv7b72D0AAKCzAAAAAAAAAEAAAICyvonYvzMz8z8AAKCzvonYP7b72D0AAKCzvonYPzMz8z8AAKCzAAAAADMz8z8AAKCzAAAAADMz8z8Ueky9")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_xxuxl"]
+resource_name = "fnat_Cube"
+_surfaces = [{
+"aabb": AABB(-1.8, 0, -0.09999998, 3.6, 2, 0.099999964),
+"attribute_data": PackedByteArray("AAAgPQAAYD0AACA9AABgPQAAID0AAGA9AAAgPQAAYD0AACA9AABgPQAAID0AAGA9AAAgPQAAYD0AAJA9AABgPQAAkD0AAGA9AACQPQAAYD0AAJA9AABgPQAAID0AAGA9AAAgPQAAYD0AACA9AABgPQAAID0AAGA9AAAgPQAAYD0AACA9AABgPQAAkD0AAGA9AAAgPQAAYD0AACA9AABgPQAAID0AAGA9AAAgPQAAYD0AACA9AABgPQAAID0AAGA9AAAgPQAAYD0AACA9AABgPQAAID0AAGA9AAAgPQAAYD0AACA9AABgPQAAkD0AAGA9"),
+"format": 34359742487,
+"index_count": 132,
+"index_data": PackedByteArray("CwAAAAwACwACAAAAAgANAAAADQAMAAAAAgALABIAAgATAA0AAgASABMABgATABIABgANABMABgAPAA0ABgASABQAFAAPAAYACwAVABIAFAASABUADAAWAAsACwAWABUADQAPABAAFAAQAA8ADQAXAAwADQAQABcAFgAOABUAFAAVABgAGAAVAA4AEAAUABgAFgABAA4AGAAOAAQAGQABABYADAAZABYAFwAZAAwAGQADAAEAGgAYAAQAEAAYABoAFwAQABoAGgAEAAUAFwAbABkAFwAaABsAGwADABkAGwAaAAUAGwAcAAMAGwAFABwAEQAJAB0AEQAIAAkAEQAdAAoAEQAKAAcA"),
+"lods": [0.6293438, PackedByteArray("CwAAAAwACwACAAAAAgANAAAADQAMAAAABgACAAsABgANAAIADAABAAsACwABAA4ABgALAA4ADAADAAEABgAOAAQADAAFAAMABgAPAA0ADAAQAAUAEAAEAAUADQAQAAwAEAAGAAQADQAPABAABgAQAA8AEQAIAAkAEQAJAAoAEQAKAAcA"), 3.0079412, PackedByteArray("AAABAAIAAAADAAEAAgABAAQAAAAFAAMABgACAAQABgAAAAIABQAGAAQABgAFAAAABwAIAAkABwAJAAoA")],
+"material": ExtResource("1_ues68"),
+"name": "color_pallete",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 30,
+"vertex_data": PackedByteArray("ZmbmvwAAAEDKzMy9vonYv7b72D0Ueky9ZmbmvwAAAADKzMy9vonYvzMz8z8Ueky9vonYP7b72D0Ueky9vonYPzMz8z8Ueky9ZmbmPwAAAADKzMy9vonYP7b72D0Ueky9vonYv7b72D0Ueky9vonYvzMz8z8Ueky9vonYPzMz8z8Ueky9ZmbmvwAAAAAAAICyZmbmvwAAAEAAAICyAAAAAAAAAEDKzMy9AAAAALb72D0Ueky9ZmbmPwAAAEDKzMy9ZmbmPwAAAEAAAICyAAAAALb72D0Ueky9AAAAAAAAAAAAAICyAAAAAAAAAADKzMy9ZmbmPwAAAAAAAICyAAAAALb72D0AAKCzvonYv7b72D0AAKCzAAAAAAAAAEAAAICyvonYP7b72D0AAKCzvonYvzMz8z8AAKCzvonYPzMz8z8AAKCzAAAAADMz8z8AAKCzAAAAADMz8z8Ueky9AAAAADMz8z8Ueky9qipU1f///7+qqqqq////P6oqqir///+/qqpUVf///z9UVaqq////P1RVVFX///8/VNWqKv///79UVaqq////P6qqqqr///8/qqpUVf///z9UVVRV////P1VVVVX///8/VVWpqv///z//v///////v/9//7////8/VNVU1f///7+pqqmq////P/9//7////8//3//P////z//vwAA////v6mqVVX///8//3//v////z+ZmZmZ////P/9//7////8/ZmaZmf///z+ZmWZm////P2ZmZmb///8//3//P////z//f/8/////P/9//z////8/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_cmars")
+
+[sub_resource type="Gradient" id="Gradient_jkqr7"]
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_pqhnj"]
+noise_type = 4
+fractal_lacunarity = 2.57
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_lly0l"]
+width = 348
+height = 191
+noise = SubResource("FastNoiseLite_pqhnj")
+color_ramp = SubResource("Gradient_jkqr7")
+
+[node name="board" type="MeshInstance3D" unique_id=1507523203]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("ArrayMesh_xxuxl")
+
+[node name="blender" type="Sprite3D" parent="." unique_id=1969258932]
+transform = Transform3D(0.09786432, 0, 0, 0, 0.09410031, 0, 0, 0, 0.09410031, 1.0468522, 1.1977583, 0)
+shaded = true
+texture_filter = 0
+texture = ExtResource("2_dd7m5")
+
+[node name="aseprite" type="Sprite3D" parent="." unique_id=1751494178]
+transform = Transform3D(0.15990578, 0, -1.7763568e-15, 0, 0.15375559, 0, 4.440892e-16, 0, 0.15375559, 0.6561916, 0.5307666, -1.7076319e-08)
+shaded = true
+texture_filter = 0
+texture = ExtResource("3_7nva4")
+
+[node name="aseprite_logo" type="Sprite3D" parent="." unique_id=1523159175]
+transform = Transform3D(0.25664595, 0, -8.881784e-16, 0, 0.24677496, 0, 0, 0, 0.24677496, 1.1752691, 0.54101676, 5.6132805e-09)
+shaded = true
+texture_filter = 0
+render_priority = -1
+texture = ExtResource("4_wr78r")
+
+[node name="godot" type="Sprite3D" parent="." unique_id=1963821376]
+transform = Transform3D(0.03941961, 0, 0, 0, 0.036533467, 0, 0, 0, 0.03653346, 1.0279777, 1.5212493, 0)
+shaded = true
+texture_filter = 0
+texture = ExtResource("3_mwnuu")
+
+[node name="obsidian" type="Sprite3D" parent="." unique_id=1241947041]
+transform = Transform3D(0.0919782, 0, 0, 0, 0.11109299, 0, 0, 0, 0.08518295, 1.0502856, 0.89917076, 0)
+shaded = true
+texture_filter = 0
+texture = ExtResource("4_7nva4")
+
+[node name="scott" type="Label3D" parent="." unique_id=1117426509]
+transform = Transform3D(0.36708, 0, 0, 0, 0.36708, 0, 0, 0, 0.36708, -1.2586899, 0.19175494, 0)
+shaded = true
+texture_filter = 0
+text = "Scott Cawthon"
+font = ExtResource("5_wr78r")
+outline_size = 8
+
+[node name="scott_sprite" type="Sprite3D" parent="." unique_id=1132414377]
+transform = Transform3D(0.1284087, 0, 0, 0, 0.1284087, 0, 0, 0, 0.12840867, -1.2947811, 0.52497435, 0)
+shaded = true
+texture_filter = 0
+texture = ExtResource("6_idoam")
+
+[node name="codeman38" type="Label3D" parent="." unique_id=631299361]
+transform = Transform3D(0.3087143, 0, 0, 0, 0.3087143, 0, 0, 0, 0.3087143, -0.80178195, 1.2797581, 0)
+shaded = true
+texture_filter = 0
+text = "CodeMan38"
+font = ExtResource("5_wr78r")
+outline_size = 8
+
+[node name="codeman38_sprite" type="Sprite3D" parent="." unique_id=490545715]
+transform = Transform3D(0.08235123, 0, 0, 0, 0.08235123, 0, 0, 0, 0.0823512, -0.7892608, 1.5211048, 0)
+shaded = true
+texture_filter = 0
+texture = ExtResource("7_14g0i")
+
+[node name="cutie" type="Label3D" parent="." unique_id=58833299]
+transform = Transform3D(0.32863224, 0, 0, 0, 0.32863224, 0, 0, 0, 0.32863224, -0.6516545, 0.7401991, 0)
+shaded = true
+texture_filter = 0
+text = "TheViDuelty"
+font = ExtResource("5_wr78r")
+outline_size = 8
+
+[node name="cutie_sprite" type="Sprite3D" parent="." unique_id=1850528682]
+transform = Transform3D(0.25060457, 0, 0, 0, 0.25060457, 0, 0, 0, 0.25060448, -0.6369263, 1.0346727, 0)
+shaded = true
+texture_filter = 1
+texture = ExtResource("8_frnbe")
+
+[node name="junglie" type="Label3D" parent="." unique_id=76642959]
+transform = Transform3D(0.32863224, 0, 0, 0, 0.32863224, 0, 0, 0, 0.32863224, -0.6772523, 0.2002747, -2.9996524e-08)
+shaded = true
+texture_filter = 0
+text = "Jungli!"
+font = ExtResource("5_wr78r")
+outline_size = 8
+
+[node name="jungli_sprite" type="Sprite3D" parent="." unique_id=522146086]
+transform = Transform3D(0.25060457, 0, 0, 0, 0.25060457, 0, 0, 0, 0.25060448, -0.6625241, 0.49474835, -2.999652e-08)
+shaded = true
+texture_filter = 1
+texture = ExtResource("9_ga1d7")
+
+[node name="dr_magexy" type="Label3D" parent="." unique_id=1173991607]
+transform = Transform3D(0.32527134, 0, 0, 0, 0.32527134, 0, 0, 0, 0.32527134, -1.3358866, 0.8275492, 0)
+shaded = true
+texture_filter = 0
+text = "Dr.Magexy"
+font = ExtResource("5_wr78r")
+outline_size = 8
+
+[node name="dr_magexy_sprite" type="Sprite3D" parent="." unique_id=948152023]
+transform = Transform3D(0.26557744, 0, 0, 0, 0.26557744, 0, 0, 0, 0.26557735, -1.322694, 1.0913224, 0)
+shaded = true
+texture_filter = 0
+texture = ExtResource("11_g4lfq")
+
+[node name="glassbrick" type="Label3D" parent="." unique_id=103113440]
+transform = Transform3D(0.29163635, 0, 0, 0, 0.29163635, 0, 0, 0, 0.29163635, -1.4361941, 1.4165857, -0.0035824776)
+shaded = true
+texture_filter = 0
+text = "glassbrick"
+font = ExtResource("5_wr78r")
+outline_size = 8
+
+[node name="glassbrick_sprite" type="Sprite3D" parent="." unique_id=658517366]
+transform = Transform3D(0.18608704, 0, 0, 0, 0.18608704, 0, 0, 0, 0.186087, -1.4143934, 1.6367311, -0.0024385452)
+shaded = true
+texture_filter = 0
+texture = ExtResource("12_h4fcm")
+
+[node name="noise" type="Sprite3D" parent="." unique_id=2041369362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.007161498, 0.9856031, -0.049591064)
+modulate = Color(0.47007585, 0.47007585, 0.47007585, 1)
+shaded = true
+double_sided = false
+texture_filter = 0
+render_priority = -1
+texture = SubResource("NoiseTexture2D_lly0l")
+
+[node name="ui_thx" type="Label3D" parent="." unique_id=310142019]
+transform = Transform3D(0.763, 0, 0, 0, 0.763, 0, 0, 0, 0.763, 0, 1.771384, 0)
+shaded = true
+texture_filter = 0
+text = "Thanks"
+font = ExtResource("5_wr78r")
+outline_size = 6
+script = ExtResource("13_dd7m5")
+button = 2
+nbt = {
+&"hover": false,
+&"set": false,
+&"trans": true
+}
+
+[node name="ui_ad" type="Label3D" parent="." unique_id=1148847795]
+transform = Transform3D(0.763, 0, 0, 0, 0.763, 0, 0, 0, 0.763, 0, 1.3987865, 0)
+shaded = true
+texture_filter = 0
+text = "здесь могла
+быть ваша
+реклама"
+font = ExtResource("5_wr78r")
+font_size = 19
+outline_size = 6
+script = ExtResource("13_dd7m5")
+button = 2
+nbt = {
+&"hover": false,
+&"set": false,
+&"trans": true
+}

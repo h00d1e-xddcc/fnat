@@ -22,4 +22,4 @@ func _ready() -> void:
 			#if arc.night.diff[i] >= 25 : diff = true
 			#else : diff = false
 		#if diff : arc_event.play_sfx({"path" = "ambient/calls/" + arc.save.lange + "/14_25"})
-	SceneManager.change_scene("res://prefabs/misc/main_menu.tscn", {"pattern" : "curtians"}, true)
+	SceneManager.change_scene("res://prefabs/misc/main_menu.tscn", {"pattern" : "curtians"})

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b55hgp1lkfm3p"]
+
+[ext_resource type="PackedScene" uid="uid://cdghcukm0ylg1" path="res://prefabs/wall_default.tscn" id="1_kwexe"]
+
+[node name="walls" type="Node3D" unique_id=612163423]
+
+[node name="wall" parent="." unique_id=588054537 instance=ExtResource("1_kwexe")]
+transform = Transform3D(-5.2453663e-07, 1, -4.371139e-08, 0, -4.371139e-08, -1, -12, -4.371139e-08, 1.9106855e-15, -5, 0, 1)
+
+[node name="wall_2" parent="." unique_id=1060985759 instance=ExtResource("1_kwexe")]
+transform = Transform3D(13.5, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -5.5, 0, -10.5)
+
+[node name="wall_3" parent="." unique_id=1087922476 instance=ExtResource("1_kwexe")]
+transform = Transform3D(15, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -5.5, 0, -2.5)

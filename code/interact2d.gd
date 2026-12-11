@@ -17,7 +17,7 @@ func push_text(text : String, options : Array[String] =  [], _name : String = ""
 	var target_value = user.text.text.length()
 	for i in range(target_value) :
 		user.text.visible_characters += 1
-		arc_event.play_sfx({"path" = "ambient/mi/text", "form" = ".wav"})
+		arc_event.play_sfx({"path" = "ambient/mi/text", "format" = ".wav"})
 		#if user.text.text[user.text.visible_characters] == "." : await get_tree().create_timer(1).timeout
 		await get_tree().create_timer(randf_range(0.03, .06)).timeout
 	await get_tree().create_timer(1).timeout
@@ -66,14 +66,14 @@ func _on__pressed(extra_arg_0: int) -> void:
 					get_node("/root/mi/main/knife").position = Vector2(2000, 2000)
 					push_text("*Ты берешь с собой клинок")
 					hide_text(2.57)
-					arc_event.play_sfx({"path" = "ambient/mi/item", "form" = ".wav"})
+					arc_event.play_sfx({"path" = "ambient/mi/item", "format" = ".wav"})
 				1 :
 					hide_buttons()
 					hide_text()
 		"door" :
 			match extra_arg_0 :
 					0 :
-						arc_event.play_sfx({"path" = "ambient/mi/escape", "form" = ".wav"})
+						arc_event.play_sfx({"path" = "ambient/mi/escape", "format" = ".wav"})
 						push_text("*Ты спускаешься в подвал, без оружия")
 						hide_text(2.57)
 					1 :

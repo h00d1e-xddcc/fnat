@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ijtfviwohum4"]
 
 [ext_resource type="ArrayMesh" uid="uid://c74iyiecd3apl" path="res://prefabs/mesh/fnat_car.res" id="1_jqes7"]
-[ext_resource type="Texture2D" uid="uid://jgcdwohtnwok" path="res://pics/milk.png" id="2_eaxvx"]
+[ext_resource type="Texture2D" uid="uid://jgcdwohtnwok" path="res://pics/entity/milk.png" id="2_eaxvx"]
 [ext_resource type="FontFile" uid="uid://cn2qpv2hkrmvl" path="res://resources/PressStart2P.ttf" id="3_eaxvx"]
 [ext_resource type="Material" uid="uid://cju1tnaihyves" path="res://resources/materials/solid.tres" id="4_4hluu"]
 

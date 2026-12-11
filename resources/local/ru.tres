@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="fnat_lange" format=3 uid="uid://bhbhrlnuad3e3"]
 
-[ext_resource type="Script" uid="uid://bqpuiajyynyh5" path="res://resources/local/language.gd" id="1_inj2a"]
+[ext_resource type="Script" uid="uid://bqpuiajyynyh5" path="res://code/language.gd" id="1_inj2a"]
 
 [resource]
 script = ExtResource("1_inj2a")

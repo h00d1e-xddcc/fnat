@@ -1,12 +1,17 @@
 [gd_scene format=3 uid="uid://dyvh6r7wneo3b"]
 
-[ext_resource type="Material" uid="uid://do6s3sdsxm7se" path="res://resources/materials/floor.tres" id="1_85sta"]
+[ext_resource type="Texture2D" uid="uid://ci53kupt2ikve" path="res://pics/textures/tile.png" id="1_me0tf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l7bat"]
+albedo_texture = ExtResource("1_me0tf")
+uv1_scale = Vector3(2, 1, 2)
+uv1_triplanar = true
+uv1_world_triplanar = true
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_ylo7o"]
 center_offset = Vector3(1, 0, 1)
 
 [node name="tile" type="MeshInstance3D" unique_id=1886201623]
 layers = 3
-material_override = ExtResource("1_85sta")
-instance_shader_parameters/add_color = Color(1, 1, 1, 1)
+material_override = SubResource("StandardMaterial3D_l7bat")
 mesh = SubResource("PlaneMesh_ylo7o")

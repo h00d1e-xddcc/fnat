@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dq7os1jqvbv15"]
 
 [ext_resource type="ArrayMesh" uid="uid://brxhoax2erfif" path="res://prefabs/mesh/fnat_milk.res" id="1_gwodo"]
-[ext_resource type="Texture2D" uid="uid://jgcdwohtnwok" path="res://pics/milk.png" id="2_fbogc"]
+[ext_resource type="Texture2D" uid="uid://jgcdwohtnwok" path="res://pics/entity/milk.png" id="2_fbogc"]
 [ext_resource type="FontFile" uid="uid://cucn2vc0sr580" path="res://resources/ChimeraRegular-Yxrj.ttf" id="3_fbogc"]
 
 [node name="milk" type="MeshInstance3D" unique_id=1613572217]

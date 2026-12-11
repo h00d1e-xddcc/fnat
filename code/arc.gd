@@ -1,8 +1,13 @@
 extends Node3D
 
+@export_group("nodes")
 @export var user : fnat_user
+@export var fan : fnat_static
+@export var spotlight : fnat_static
+@export var guard : fnat_guard
 @export var world : WorldEnvironment
 @export var screen : fnat_screen
+@export_group("misc")
 @export var debug : bool
 @export var usage : float = 1.75
 @export var time : float
@@ -21,9 +26,13 @@ extends Node3D
 @export var loss : bool = false
 @export var iddqd : bool
 @export var is_can_add_power : bool = true
+@export var nbt : Dictionary = {"ver" = "fnat v26.13.0",}
 
+
+signal retranslate
 signal out_of_power
 signal second_pass
+
 
 func loadout(type : int = 0) -> void:
 	match type :
@@ -72,7 +81,7 @@ func pass_time() :
 			arc.user.process_mode = Node.PROCESS_MODE_DISABLED
 			await get_tree().create_timer(.257).timeout
 			arc.loss = true
-			SceneManager.change_scene("res://prefabs/misc/the_end.tscn", {"pattern" : "curtians"}, true )
+			SceneManager.change_scene("res://prefabs/misc/the_end.tscn", {"pattern" : "curtians"} )
 	else :
 		if time >= 480 : 
 			second_pass.disconnect(pass_time)
@@ -85,7 +94,7 @@ func pass_time() :
 			if arc.night.true_night : 
 				arc.save.night += 1
 				arc.save_settings()
-			SceneManager.change_scene("res://prefabs/misc/the_end.tscn", {"pattern" : "curtians"}, true )
+			SceneManager.change_scene("res://prefabs/misc/the_end.tscn", {"pattern" : "curtians"} )
 	match arc.user.state :
 		arc.user.action.minigame : pass
 		_ :
@@ -139,19 +148,19 @@ func pause() :
 				get_tree().paused = true
 				arc_event.play_sfx({"type" = "2d", "path" = "user/pause"})
 				#arc.user.audios["pause"].playing = true
-				get_node("/root/main/office/triggers/vhs").visible = true
+				get_node("/root/dinner/guard/triggers/vhs").visible = true
 			else : arc_event.play_sfx({"type" = "2d", "path" = "user/pause_error"})
 		true :
 			Engine.time_scale = 1
 			get_tree().paused = false
 			#arc.user.audios["pause"].playing = false
 			arc_event.play_sfx({"path" = "user/pause_un"})
-			get_node("/root/main/office/triggers/vhs").visible = false
+			get_node("/root/dinner/guard/triggers/vhs").visible = false
 			await get_tree().create_timer(3.1).timeout
 			is_can_pause = true
 		_ :
 			print("ляяя, надо сделать, чтобы bool имел третье свойство, maybe, вот смеха будет XD")
-	user.source["pause"].volume_db = arc.save.volume - 5
+	#user.source["pause"].volume_db = arc.save.volume - 5
 
 func run_out_power() :
 	out_of_power.disconnect(run_out_power)
@@ -189,43 +198,30 @@ func change_da_note(value : int = -1, size : int = 18) :
 	note.font_size = size
 	DisplayServer.window_set_title(note.text)
 
-func save_settings() :
-	ResourceSaver.save(save, "user://fnat.tres")
+func rand() -> int :
+	return randi_range(0,100)
 
-func retranslate_title() :
-	# yandere
-	#get_node("/root/main_menu/ui/main/buttons/custom_night").text = lang.get_word("ui_custom")
-	$/root/main/main/board/thanks.text = lang.get_word("ui_thanks")
-	#get_node("/root/main_menu/ui/thanks/thanks_back").text = lang.get_word("ui_back")
-	$/root/main/office/screen/sub/ui/garbage_drop/background/texture_rect/settings/control/slider/grid_container/label.text = lang.get_word("ui_volume")
-	$"/root/main/office/screen/sub/ui/garbage_drop/background/texture_rect/settings/control/check/grid_container/v-sync".text = lang.get_word("ui_v-sync")
-	$"/root/main/office/screen/sub/ui/garbage_drop/background/texture_rect/settings/control/check/grid_container/full-screen".text = lang.get_word("ui_fullscreen")
-	$"/root/main/office/screen/sub/ui/garbage_drop/background/texture_rect/settings/control/check/grid_container/one".text = lang.get_word("one")
-	#get_node("/root/main_menu/ui/build/control/lang").text = arc.save.lange
-	#get_node("/root/main_menu/ui/build/cont/back").text = lang.get_word("ui_back")
-	#get_node("/root/main_menu/ui/custom_night/cont/start").text = lang.get_word("ui_cont")
-	#get_node("/root/main_menu/ui/custom_night/cont/p_s_").text = lang.get_word("p.s.")
-	#get_node("/root/main_menu/ui/custom_night/cont/back").text = lang.get_word("ui_back")
-	#get_node("/root/main_menu/ui/disclaimer_back/title").text = lang.get_word("ui_dis_title")
-	#
-	#get_node("/root/main_menu/ui/loadout_back/loadout/flashlight").text = lang.get_word("ui_flashligh")
-	#get_node("/root/main_menu/ui/loadout_back/loadout/flashlight_charge").text = lang.get_word("ui_flashlight_recharge")
-	#get_node("/root/main_menu/ui/loadout_back/loadout/pc").text = lang.get_word("ui_pc")
-	#get_node("/root/main_menu/ui/loadout_back/loadout/left").text = lang.get_word("ui_left")
-	#get_node("/root/main_menu/ui/loadout_back/loadout/light").text = lang.get_word("ui_light")
-	#get_node("/root/main_menu/ui/loadout_back/loadout/under").text = lang.get_word("ui_hide")
-	#get_node("/root/main_menu/ui/loadout_back/loadout/right").text = lang.get_word("ui_right")
-	#get_node("/root/main_menu/ui/loadout_back/loadout/scheme").text = lang.get_word("ui_scheme")
-	#get_node("/root/main_menu/ui/loadout_back/loadout/pause").text = lang.get_word("ui_pause")
-	#get_node("/root/main_menu/ui/loadout_back/loadout/cam").text = lang.get_word("ui_cam")
-	#get_node("/root/main_menu/ui/loadout_back/loadout/peek").text = lang.get_word("ui_peek")
-	#get_node("/root/main_menu/ui/main/buttons/settings").text = lang.get_word("ui_build")
-	
-	#get_node("/root/main_menu/sub/thanks/da_rules/label").text = lang.get_word("da_rules")
-	#get_node("/root/main_menu/sub/thanks/board/thanks").text = lang.get_word("ui_thanks")
-	$/root/main/main/board/ad.text = lang.get_word("thanks_ad")
-	
-	#get_node("/root/main_menu/ui/build/warning").text = lang.get_word("")
-	#get_node("/root/main_menu/ui/build/control/v_box_container/option_button").set_item_text(0, lang.get_word("ui_voice"))
-	
-	
+#region settings
+func settings_load() -> bool : 
+	if FileAccess.file_exists("user://fnat.tres") : 
+		arc.save = ResourceLoader.load("user://fnat.tres") as fnat_save
+		if arc.save.nbt.get("fullscreen", false) : get_window().mode = Window.MODE_FULLSCREEN
+		if arc.save.nbt.get("vsync", false) : DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_ENABLED)
+		else : DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED)
+		return true
+	return false
+
+func settings_create() :
+	arc.save = fnat_save.new()
+
+func settings_save() :
+	ResourceSaver.save(save, "user://fnat.tres")
+#endregion
+
+func warning_push() -> void:
+	arc_event.popup(preload("res://pics/entity/b5.svg"), tr("ui_warning"), tr("ui_case") + tr("ui_case_uk"), true)
+	push_warning("someting did wrong")
+
+func error_push(desc : String, title: String = "unknow") -> void:
+	arc_event.popup(preload("res://pics/entity/b7.svg"), title, desc, true)
+	push_warning(tr("ui_error") + " > " + desc + " ; " + title)

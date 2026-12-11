@@ -74,7 +74,6 @@ var _pending_loads := { }
 var _ready_scenes := { }
 var _discarded_loads := { }
 var _failed_loads := { }
-@export var title : Label #
 
 func _ready() -> void:
 	var configured_player := SceneManagerSettings.get_animation_player_path()
@@ -95,7 +94,7 @@ func _ready() -> void:
 ## [br][br]
 ## If the load fails the swap is abandoned and the screen fades back in, leaving the current
 ## scene running.
-func change_scene(path: Variant, setted_options: Dictionary = { }, fast_change : bool = false) -> void:
+func change_scene(path: Variant, setted_options: Dictionary = { }) -> void:
 	assert(
 		path == null or path is String or path is PackedScene,
 		'Path must be a string or a PackedScene',
@@ -117,8 +116,6 @@ func change_scene(path: Variant, setted_options: Dictionary = { }, fast_change :
 				return
 			await _replace_scene(following_scene, options)
 	await _adapter.create_timer(options["wait_time"]).timeout
-	if fast_change == false:
-		await get_tree().create_timer(2.57).timeout #
 	if not options["skip_fade_in"]:
 		await fade_in(setted_options)
 
@@ -500,11 +497,3 @@ func _clear_inactive_player(active: AnimationPlayer) -> void:
 		_shader_blend_rect.material.set_shader_parameter("dissolve_amount", 0.0)
 	elif is_instance_valid(_user_animation_player) and _user_animation_player.has_animation("RESET"):
 		_user_animation_player.play("RESET")
-
-func set_title(text : String = "") :
-	title.text = text
-	#burn_target = .34
-	#await get_tree().create_timer(5).timeout
-	#burn_target = -18
-	await get_tree().create_timer(10).timeout
-	title.visible = false

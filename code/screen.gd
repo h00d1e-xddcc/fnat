@@ -1,32 +1,31 @@
 extends StaticBody3D
 class_name fnat_screen
 
+@export_category("nodes")
 @export var status : Label
 @export var time : Label
 @export var info : Label
 @export var sub : SubViewport
 @export var mesh : MeshInstance3D
 @export var cam : Control
-@export var scheme : Node2D
+@export var scheme : Control
 @export var booting : Control
-@export var sfx : AudioStreamPlayer3D
 @export var noise : Control
-@export var noise_sfx : AudioStreamPlayer3D
 @export var ad : Control
-@export var ad_source : AudioStreamPlayer
-@export var garbage : Control
 @export var teto_input : Control
+@export var vissy : Control
+@export var hacking : Control
+@export var wallpaper : Control
+@export var sfx : AudioStreamPlayer3D
+@export var noise_sfx : AudioStreamPlayer3D
+@export var ad_source : AudioStreamPlayer3D
+
+@export_category("variables")
 @export var teto_word : String
 @export var hour : int
 @export var adblock : int = 90
 @export var antivuris : int = 90
 @export var cool_down = 3.15
-@export var vissy : Control
-@export var hacking : Control
-@export var array : MultiMeshInstance2D
-@export var wallpaper : Control
-@export var inventory : Control
-@export var inventory_slots : Array[Control]
 
 func disable_all() :
 	hacking.visible = false
@@ -35,19 +34,28 @@ func disable_all() :
 	ad.visible = false
 	sfx.playing = false
 
+#region master
 func _ready() -> void:
+	arc.screen = self
 	input_event.connect(_on_input_event)
 	noise.visible = false
 	vissy.visible = false
 	teto_input.visible = false
-	for i in arc.save.inventory.slots.size() :
-		var button = preload("res://prefabs/misc/slot.tscn").instantiate()
-		get_node("$sub/ui/garbage_drop/background/texture_rect/inventory/grid_container").add_child(button)
-		#button.get_node("item").texture = arc.save.inventory[i].texture
-		
-	if randi_range(0,100) > 80 : $sub/ui/wallpaper/tme.visible = true
-	if randi_range(0,100) > 80 : $sub/ui/wallpaper/ds.visible = true
 
+	if randi_range(0,100) > 80 : $sub/ui/wallpaper/tme.visible = true
+	if randi_range(0,100) > 90 : $sub/ui/wallpaper/ds.visible = true
+
+	var cams = $/root/dinner/cams
+	$sub/ui/cam.texture = cams.get_texture()
+	$sub/ui/scheme/map.texture = $/root/dinner/office/minimap.get_texture()
+	while true :
+		await get_tree().create_timer(randf_range(.1, .3)).timeout
+		cams.render_target_update_mode = SubViewport.UPDATE_ONCE
+		$/root/dinner/cams.render_target_update_mode = SubViewport.UPDATE_ONCE
+
+#endregion
+#region input
+var selected = false
 func _on_input_event(camera : Camera3D, event : InputEvent, event_position : Vector3, normal : Vector3, shape_idx: int) :
 		if arc.loss : return
 		var mouse3D = mesh.global_transform.affine_inverse() * event_position
@@ -58,13 +66,18 @@ func _on_input_event(camera : Camera3D, event : InputEvent, event_position : Vec
 		mouse2D /= plane_size
 
 		event.position = mouse2D * Vector2(sub.size)
-		sub.push_input(event)
+		sub.push_input(event, true)
 
+func set_select(value : bool) :
+	selected = value 
+	match  selected :
+		true : pass
+#endregion
 func update_text() :
 	status.text = arc.lang.get_word("ui_usage") + " " + str(arc.usage)
 	status.text += "\n" + arc.lang.get_word("ui_power") + " " + str(int(arc.batary))
 	hour = int(arc.time / 60)
-	
+
 	#time.text = str(arc.night.start_night) + " " + arc.lang.get_word("ui_night")
 	#time.text += "\n" + str(hour) + " " + arc.lang.get_word("ui_time_am")
 
@@ -82,19 +95,17 @@ func _pressed(extra_arg_0: StringName) -> void:
 	arc_event.play_sfx({"type" = "2d", "path" = "user/swap"})
 
 func _on_scheme_pressed() -> void:
-	if scheme.visible == true or arc.user.spot_light.visible == false : return
+	if scheme.visible == true or arc.spotlight.visible == false : return
 	cam.visible = false
-	arc.screen.garbage.visible = false
 	scheme.visible = true
 	wallpaper.visible = true
 	get_node("sub/ui/audio").visible = false
 	arc_event.play_sfx({"type" = "2d", "path" = "user/swap"})
 	
 func _on_cam_pressed() -> void:
-	if cam.visible == true or arc.user.spot_light.visible == false : return
-	garbage.visible = false
+	if cam.visible == true or arc.spotlight.visible == false : return
 	scheme.visible = false
-	if arc.user.cam.is_audio_only :
+	if arc.guard.cam.is_audio_only :
 		cam.visible = false
 		get_node("sub/ui/audio").visible = true
 	else :
@@ -130,8 +141,7 @@ func play_uniq_room_sfx() :
 			if arc.room_check(3, "kitchen") :
 				to_play = "anim/bear/cooking/" + str(randi_range(0,4))
 	if to_play == "" : return
-	volume -= - arc.save.volume
-	play(to_play, volume)
+	play(to_play, (volume + 10) * arc.save.nbt.get("ambient"))
 
 func play(path : String, vol_degr : int = 0, rand : bool = true) :
 	if path == "" : return
@@ -185,70 +195,42 @@ func clear_screen() :
 	wallpaper.visible = true
 	cam.visible = false
 	scheme.visible = false
-	garbage.visible = false
-	$sub/scenes/custom.visible = false
-	$sub/scenes/garbage.visible = false
-	$sub/scenes/build.visible = false
-	$sub/scenes/trailer.visible = false
 
-func advestment(value : int = -1) :
+func advestment(value : int = 0, melody : int = 0, is_russian : bool = false) :
 	if randi_range(0,100) > adblock : return
-	var roll = randi_range(0,123)
-	if value != -1 : roll = value
-	if arc.save.lange == "ru" and randi_range(0, 100) > 85 :
-		ad.get_node("panel/sprite").texture = load("res://pics/ad/ru/" + str(randi_range(0,16)) + ".jpg")
-	else :
-		ad.get_node("panel/sprite").texture = load("res://pics/ad/" + str(roll) + ".jpg")
-		if ad.get_node("panel/sprite").texture == null : ad.get_node("panel/sprite").texture = load("res://pics/ad/" + str(roll) + ".webp")
-		if ad.get_node("panel/sprite").texture == null : ad.get_node("panel/sprite").texture = load("res://pics/ad/" + str(roll) + ".png")
+	var roll
+	match value :
+		0 : roll = randi_range(1,169)
+		_ : roll = value
+	if arc.rand() >= 90 : is_russian = true
+	if is_russian : ad.get_node("panel/sprite").texture = load("res://pics/ad/ru/" + str(roll) + ".webp")
+	else : ad.get_node("panel/sprite").texture = load("res://pics/ad/" + str(roll) + ".webp")
+	if ad.get_node("panel/sprite").texture == null : arc.error_push(str(roll), "adblock")
 
-	var roll_audio = str(randi_range(0,22))
-	if arc.save.lange == "ru"  and randi_range(0,100) > 99 : roll_audio = "-1"
-	ad_source.stream = load("res://resources/sounds/anim/virus/" + roll_audio + ".ogg")
-	if roll_audio == "9" or roll_audio == "22" : ad_source.volume_db = randi_range(-30, -25)
-	else : ad_source.volume_db = randi_range(-17, -10)
+	var roll_audio
+	match melody :
+		0: roll_audio = str(randi_range(0,22))
+		_ : roll_audio = str(melody)
+	if arc.save.lange == "ru"  and randi_range(0,100) > 99 : roll_audio = "-57"
+
+	ad_source.stream = load("res://audio/anim/virus/" + roll_audio + ".ogg")
+	match roll_audio :
+		"9", "22" : ad_source.volume_db = randi_range(-30, -20)
+		_ : ad_source.volume_db = randi_range(-3, 3)
+	ad_source.volume_db += 10 * arc.save.nbt.get("ambient")
 	ad_source.pitch_scale = randf_range(.9,1.15)
 	ad_source.play(randf_range(1,7))
 	if ad.get_node("panel/sprite").texture == null :
-		if arc.save.lange == "ru" :
-			ad.get_node("panel/sprite").texture = preload("res://pics/ad/ru/adblock.jpg")
-			push_error("403 ad_ru -> " + str(value))
-		else : 
-			ad.get_node("panel/sprite").texture = preload("res://pics/ad/adblock.png")
-			push_error("403 ad -> " + str(value))
+		match arc.save.nbt.get("lange") :
+			"russian", "wussian" :
+				ad.get_node("panel/sprite").texture = preload("res://pics/ad/ru/adblock.webp")
+				arc.error_push("реклама" + "не загружена > " + str(roll_audio))
+			"english", "ensliw", _ :
+				ad.get_node("panel/sprite").texture = preload("res://pics/ad/adblock.webp")
+				arc.error_push("ad" + "aren't loaded > " + str(roll_audio))
 		ad_source.stop()
 	ad.get_node("panel/sprite/button").position = Vector2(randi_range(120, 800), randi_range(30, 500))
 	ad.visible = true
-
-#func game_math() :
-	#var power_to_add = 0.0
-	#
-	#var add0 = randi_range(13, 57)
-	#var add1 = randi_range(1, 42)
-	#var add2 = randi_range(8, 32)
-	#var user_add_input : int
-	#if user_add_input == add0 + add1 + add2 : power_to_add += randf_range(.75, 2.4)
-	#
-	#var sub0 = randi_range(13, 57)
-	#var sub1 = randi_range(1, 42)
-	#var sub2 = randi_range(8, 32)
-	#var user_sub_input : int
-	#if user_sub_input == sub0 - sub1 - sub2 : power_to_add += randf_range(.75, 2.4)
-	#
-	#var mult0 = randi_range(1, 10)
-	#var mult1 = randi_range(8, 14)
-	#var mult2 = randi_range(0, 4)
-	#var user_mul_input : int
-	#if user_mul_input == mult0 * mult1 * mult2 : power_to_add += randf_range(.75, 2.4)
-#
-	#var div0 = randi_range(1, 10)
-	#var div1 = randi_range(8, 14)
-	#var div2 = randi_range(0, 4)
-	#var user_div_input : int
-	#if user_div_input == div0 * div1 * div2 : power_to_add += randf_range(.75, 2.4)
-	#
-	#arc.batary += power_to_add
-
 
 func shock(extra_arg_0: StringName) -> void:
 	arc.button_delay(get_node("sub/ui/scheme/shock/" + extra_arg_0), cool_down)
@@ -281,7 +263,7 @@ func summon_vissy() :
 	get_node("sub/ui/vissy/panel/vissy").texture = load("res://pics/v" + str(randi_range(0,2)) + ".png")
 	var roll0 = randi_range(0,17)
 	var roll1 = randi_range(0,17)
-	if roll1 == roll0 : roll1 = roll0 - 1
+	#if roll1 == roll0 : 
 	get_node("sub/ui/vissy/panel/grid_container/" + str(roll0)).visible = true
 	get_node("sub/ui/vissy/panel/grid_container/" + str(roll1)).visible = true
 
@@ -342,14 +324,7 @@ func _vhovered(extra_arg_0: int) -> void:
 
 #endregion
 
-#region tf2_panel
-
-func update_garbage() :
-	$sub/ui/garbage_drop/v/coins.text = str(arc.save.coins)
-	$sub/ui/garbage_drop/v/gems.text = str(arc.save.gems)
-
-func promo(boolean : bool = false) :
-	get_node("sub/ui/garbage_drop/promo").visible = boolean
+#region tf2
 
 func promo_enter(new_text: String) -> void:
 	if arc.save.promo_used.has(new_text) : return
@@ -364,89 +339,18 @@ func promo_enter(new_text: String) -> void:
 		_ : return
 	arc.save.promo_used.append(new_text)
 	arc.save_settings()
-	update_garbage()
-	promo()
 
-func _promo_pressed() -> void:
-	promo(!get_node("sub/ui/garbage_drop/promo").visible)
-
-func _on_garbage_pressed() -> void:
-	clear_screen()
-	match garbage.visible :
-		true :
-			garbage.visible = false
-		false :
-			garbage.visible = true
-			wallpaper.visible = false
-
-func slut_ad(time : float = 5) :
+func slut_ad(timer : int = 8) :
 	advestment()
 	var but : Button = $sub/ui/ad/panel/sprite/button
-	var timer = time
 	but.disabled = true
-	but.text = arc.lang.get_word("ui_cont") + " (" + str(int(time)) + ")"
-	for i in range(8) :
+	but.text = arc.lang.get_word("ui_cont") + " (" + str(int(timer)) + ")"
+	for i in range(timer) :
 		await get_tree().create_timer(1).timeout
-		time -= 1
-		but.text = arc.lang.get_word("ui_cont") + " (" + str(int(time)) + ")"
+		timer -= 1
+		but.text = arc.lang.get_word("ui_cont") + " (" + str(int(timer)) + ")"
 	but.text = arc.lang.get_word("ui_cont")
 	but.disabled = false
 	arc.save.coins += 4
 	arc.save_settings()
-	update_garbage()
-#endregion
-
-#region settings
-
-func _swap_screen(extra_arg_0: String) -> void:
-	$sub/ui/garbage_drop/background/texture_rect/settings.visible = false
-	$sub/ui/garbage_drop/background/texture_rect/inventory.visible = false
-	$sub/ui/garbage_drop/background/texture_rect/shop.visible = false
-	$sub/ui/garbage_drop/background/texture_rect/scrap.visible = false
-	get_node("sub/ui/garbage_drop/background/texture_rect/" + extra_arg_0).visible = true
-
-func _on_lange_item_selected(index: int) -> void:
-	match index :
-		0 : arc.lang = preload("res://resources/local/en.tres")
-		1 : arc.lang = preload("res://resources/local/ru.tres")
-	arc.save.lange = arc.lang.get_lange()
-	arc.retranslate_title()
-	arc.save_settings()
-
-func _on_option_button_item_selected(index: int) -> void:
-	arc.save.voiceover = index
-	arc.save_settings()
-
-func _voiceover_selected(index: int) -> void:
-	print(index)
-	arc.save.voiceover = index
-	arc.save_settings()
-	update_warning(arc.lang.get_word("ui_warn"))
-
-func _on_vsync_toggled(toggled_on: bool) -> void:
-	if toggled_on : DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_ENABLED)
-	else : DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED)
-	arc.save.vsync = toggled_on
-	arc.save_settings()
-
-func _set_new_volume(value_changed: bool) -> void:
-	arc.save.volume = $/root/main/office/screen/sub/ui/garbage_drop/background/texture_rect/settings/control/slider/grid_container/label.value
-	arc.save_settings()
-############################################################################################################
-
-func _one_toggled(toggled_on: bool) -> void:
-	arc.save.one = toggled_on
-	arc.save_settings()
-	update_warning(arc.lang.get_word("ui_one"))
-
-func _fullscreen_swap() -> void:
-	var toggled_on : bool = $"/root/main/office/screen/sub/ui/garbage_drop/background/texture_rect/settings/control/check/grid_container/full-screen".button_pressed # ничего себе, как можно
-	if toggled_on : get_window().mode = Window.MODE_FULLSCREEN
-	else : get_window().mode = Window.MODE_WINDOWED
-	arc.save.fullscreen = toggled_on
-	arc.save_settings()
-
-func update_warning(text : String) :
-	$/root/main/office/screen/sub/ui/garbage_drop/texture_rect/settings/warning.text = text
-	$/root/main/office/screen/sub/ui/garbage_drop/texture_rect/settings/warning.visible = true
 #endregion
