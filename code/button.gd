@@ -1,7 +1,7 @@
 extends Node
 class_name fnat_button
 
-enum button_type {DEFAULT, INPUT, LABLE, CHECK, DROP, CAM, QUIT}
+enum button_type {DEFAULT, INPUT, LABLE, CHECK, DROP, CAM, QUIT, TAB}
 
 @export var button : button_type
 @export var nbt : Dictionary = {"trans" = true, "hover" = true, "input" = false}
@@ -39,6 +39,14 @@ func _pressed() -> void:
 					SceneManager.change_scene("res://prefabs/misc/thanks.tscn")
 					self.disabled = true
 		button_type.QUIT : get_tree().quit(1)
+		button_type.TAB :
+			match name :
+				"main" :
+					arc_console.get_node("panel/main").visible = true
+					arc_console.get_node("panel/debug").visible = false
+				"debug" :
+					arc_console.get_node("panel/main").visible = false
+					arc_console.get_node("panel/debug").visible = true
 
 		button_type.CHECK : 
 			if self.button_pressed : self.text = "1"

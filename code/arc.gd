@@ -7,8 +7,8 @@ extends Node3D
 @export var guard : fnat_guard
 @export var world : WorldEnvironment
 @export var screen : fnat_screen
+#@export var kompukter : fnat_kompukter
 @export_group("misc")
-@export var debug : bool
 @export var usage : float = 1.75
 @export var time : float
 @export var batary : float = 57.9
@@ -41,8 +41,7 @@ func loadout(type : int = 0) -> void:
 			world = get_node("/root/main/world")
 			screen = get_node("/root/main/office/screen")
 
-			if world == null : return
-			if debug == true:
+			if save.nbt.get("debut", false):
 				world.environment.background_color = Color.WHITE
 			else :
 				world.environment.background_color = Color.BLACK

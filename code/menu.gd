@@ -32,9 +32,6 @@ func change_state(state : String, time : float = 0) :
 	await get_tree().create_timer(time).timeout
 	get_node(state + "/camera").current = true
 
-func entiry_spawn() :
-	var kasane = preload("res://prefabs/anims/kasane.tscn").instantiate()
-
 func INPUT() :
 	if Input.is_action_just_pressed("cancel") : change_state("main")
 	if Input.is_action_just_pressed("cam") : change_state("custom")

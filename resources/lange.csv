@@ -49,6 +49,7 @@ ui_left,лево,left,лева,weft
 ui_forward,вперед,forward,в атаку,awwak
 ui_console,консоль,console,щанщол,kanwowe
 ui_,,,,
+ui_debug,режим отладки,debug mode,підовскіе штучки,faggots things
 ui_backward,назад,backward,ни щаху нащат,won’t wtep wack
 ui_right,право,right,пвава,wigght
 ui_night,ночь,night,нощ,niggight
@@ -150,7 +151,7 @@ note58,пожалуйста не\nломать четверную\nстену,Pl
 note59,Слово Тето\n Сегодня,Teto Word of\n The Day,,
 note60,"Отец!\n ну ты видел,\nвидел?",father\\n it's me,,
 note61,выключи будильник,alarm off,,
-note62,,You feel your\n sins crawling on\n your back,,
+note62,єто курица или утка?\nхочу такую,You feel your\n sins crawling on\n your back,,
 note63,,Static 56k dial\\n-up modem\\n noises,,
 note64,,Ugh! This isn't over!\\n A Kobold warrior\\n never forgets his\\n quarry,,
 note65,,Seize forbidden\\n treasures. \\nSummon alien\\n gods. Feed on\\n your disciples,,
@@ -187,7 +188,7 @@ note95,,,,
 note96,,,,
 note97,,,,
 note98,,,,
-note99,,,,
+note99,яйца по 700 рублей,byuing eggs for 100 dolla,яица за 40 долларів,
 note100,,,,
 title_,,,,
 t_idea,автор идеи Скотт Коутан,original author Scott Coutan,недопонятый гений с цветовой слепотой,

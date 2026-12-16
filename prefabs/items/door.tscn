@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://urahk1wbdneo"]
+
+[ext_resource type="PackedScene" uid="uid://cdghcukm0ylg1" path="res://prefabs/wall_default.tscn" id="3_anph4"]
+
+[node name="door" type="Node3D" unique_id=1065813538]
+
+[node name="l1" parent="." unique_id=588054537 instance=ExtResource("3_anph4")]
+transform = Transform3D(-0.5, 2.911179e-08, 1.9106857e-15, 0, 2.9111785e-08, -1, 2.1855698e-08, 0.666, 4.371139e-08, 0, 0, 0.333)
+
+[node name="l2" parent="." unique_id=1692588804 instance=ExtResource("3_anph4")]
+transform = Transform3D(-1.45558925e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -0.333, -4.371139e-08, 1.9106855e-15, 0, 0, 0)
+visible = false
+
+[node name="r0" parent="." unique_id=1388611357 instance=ExtResource("3_anph4")]
+transform = Transform3D(-0.49999997, 5.9604645e-08, -5.3290705e-15, 4.597552e-16, -2.9111783e-08, -1, -5.9604645e-08, -0.66599995, 4.3711385e-08, 0, 0, -2.333)
+
+[node name="r3" parent="." unique_id=2088630734 instance=ExtResource("3_anph4")]
+transform = Transform3D(-1.45558925e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 0.333, -4.371139e-08, 1.9106855e-15, -0.5, 0, -2)
+visible = false

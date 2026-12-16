@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b7dexg7f8r2gi"]
 
-[ext_resource type="PackedScene" uid="uid://dhiqkqfunjo5a" path="res://prefabs/wall_rotated.tscn" id="2_ld07t"]
+[ext_resource type="PackedScene" uid="uid://cdghcukm0ylg1" path="res://prefabs/wall_default.tscn" id="2_pc82h"]
 [ext_resource type="ArrayMesh" uid="uid://b7milqfb0xs33" path="res://prefabs/mesh/fnat_window.res" id="3_krkvt"]
 
 [sub_resource type="Gradient" id="Gradient_2xij5"]
@@ -27,14 +27,21 @@ noise = SubResource("FastNoiseLite_r8utb")
 color_ramp = SubResource("Gradient_2xij5")
 
 [node name="window" type="Node3D" unique_id=2111428700]
+rotation_order = 0
 
 [node name="window" type="MeshInstance3D" parent="." unique_id=1441925880]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -0.16567941)
+transform = Transform3D(-6.556708e-08, 0, 1, 0, 1, 0, -1.5, 0, -4.371139e-08, 0, 0, -0.235)
+rotation_order = 0
 layers = 3
 mesh = ExtResource("3_krkvt")
 
 [node name="first" type="Sprite3D" parent="window" unique_id=1820797785]
 transform = Transform3D(-1.322901e-08, 0, -0.309, 0, 0.38748595, 0, 0.30264452, 0, -1.35068206e-08, 0.106890604, 1.5327821, 1.5496494)
+shaded = true
+texture = SubResource("NoiseTexture2D_krkvt")
+
+[node name="first_2" type="Sprite3D" parent="window" unique_id=745312324]
+transform = Transform3D(-1.322901e-08, 0, -0.309, 0, 0.38748595, 0, 0.30264452, 0, -1.35068206e-08, -0.06695886, 1.5327821, 1.5496494)
 shaded = true
 texture = SubResource("NoiseTexture2D_krkvt")
 
@@ -58,26 +65,23 @@ transform = Transform3D(-1.3229009e-08, 0, -0.428892, 0, 0.36771, 0, 0.30264455,
 shaded = true
 texture = SubResource("NoiseTexture2D_n33ga")
 
-[node name="wall2" parent="." unique_id=1995005564 instance=ExtResource("2_ld07t")]
-transform = Transform3D(3, 0, 0, 0, -6.7794836e-08, -0.257335, 0, 1.115, -8.086607e-09, 0, 2.3374457, 0)
+[node name="wall" parent="." unique_id=588054537 instance=ExtResource("2_pc82h")]
+transform = Transform3D(3, 1.9670123e-08, -1.5906456e-16, 0, -4.371139e-08, -0.185, -5.9010368e-08, 1, -8.086607e-09, 0, 0, 0)
 
-[node name="walls" parent="wall2" index="0" unique_id=1741691725]
-transform = Transform3D(1, 0, 0, 0, 1, -4.440892e-16, 0, 0, 1, 0, -0.30000004, -0.5)
-
-[node name="up" parent="wall2" index="1" unique_id=683867407]
+[node name="up" parent="wall" index="2" unique_id=683867407]
 visible = false
 
-[node name="down" parent="wall2" index="2" unique_id=175793528]
+[node name="down" parent="wall" index="3" unique_id=175793528]
 visible = false
 
-[node name="wall3" parent="." unique_id=588054537 instance=ExtResource("2_ld07t")]
-transform = Transform3D(3, 0, 0, 0, -5.5805234e-08, -0.211825, 0, 1.115, -8.086607e-09, 0, -0.06255436, 0)
+[node name="wall_2" parent="." unique_id=1931656470 instance=ExtResource("2_pc82h")]
+transform = Transform3D(3, 1.9670123e-08, -1.5906456e-16, 0, -7.277946e-08, -0.308025, -5.9010368e-08, 1, -8.086607e-09, 0, 2.365, 0)
 
-[node name="up" parent="wall3" index="1" unique_id=683867407]
+[node name="up" parent="wall_2" index="2" unique_id=683867407]
 visible = false
 
-[node name="down" parent="wall3" index="2" unique_id=175793528]
+[node name="down" parent="wall_2" index="3" unique_id=175793528]
 visible = false
 
-[editable path="wall2"]
-[editable path="wall3"]
+[editable path="wall"]
+[editable path="wall_2"]

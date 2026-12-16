@@ -37,8 +37,8 @@ func disable_all() :
 #region master
 func _ready() -> void:
 	arc.screen = self
-	input_event.connect(_on_input_event)
 	noise.visible = false
+	input_event.connect(_on_input_event)
 	vissy.visible = false
 	teto_input.visible = false
 
@@ -56,22 +56,27 @@ func _ready() -> void:
 #endregion
 #region input
 var selected = false
-func _on_input_event(camera : Camera3D, event : InputEvent, event_position : Vector3, normal : Vector3, shape_idx: int) :
-		if arc.loss : return
-		var mouse3D = mesh.global_transform.affine_inverse() * event_position
-		var mouse2D = Vector2(mouse3D.x,mouse3D.z)
+func _on_input_event(camera: Node, event: InputEvent, event_position: Vector3, normal: Vector3, shape_idx: int) -> void:
+	var mouse3D = mesh.global_transform.affine_inverse() * event_position
+	var calculate2DPosition = Vector2(mouse3D.x, mouse3D.z)
 
-		var plane_size = mesh.mesh.size
-		mouse2D += plane_size / 2
-		mouse2D /= plane_size
+	var planeSize = mesh.mesh.size
+	calculate2DPosition += planeSize / 2
+	calculate2DPosition /= planeSize
+	
+	var mouse2D = calculate2DPosition * Vector2(sub.size)
+	
+	event.position = mouse2D
 
-		event.position = mouse2D * Vector2(sub.size)
-		sub.push_input(event, true)
+	sub.push_input(event)
 
-func set_select(value : bool) :
-	selected = value 
-	match  selected :
-		true : pass
+func set_select(boolean: bool):
+	selected = boolean
+	
+	if boolean:
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	else:
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 #endregion
 func update_text() :
 	status.text = arc.lang.get_word("ui_usage") + " " + str(arc.usage)

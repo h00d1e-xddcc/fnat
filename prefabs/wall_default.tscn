@@ -25,7 +25,7 @@ center_offset = Vector3(0.5, 0, -1)
 size = Vector3(1, 0.51, 0.04)
 
 [node name="wall" type="MeshInstance3D" unique_id=588054537]
-transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, 0)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
 layers = 3
 material_override = SubResource("StandardMaterial3D_epgmp")
 mesh = SubResource("PlaneMesh_mtbu6")

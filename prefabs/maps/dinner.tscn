@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://cysvfnvcigsre" path="res://code/guard.gd" id="5_lkmjy"]
 [ext_resource type="FontFile" uid="uid://cn2qpv2hkrmvl" path="res://resources/PressStart2P.ttf" id="6_316w2"]
 [ext_resource type="AudioStream" uid="uid://bywng5s6wsc6g" path="res://audio/user/pause_loop.ogg" id="7_e6836"]
+[ext_resource type="PackedScene" uid="uid://cp6qqfqs3w7m5" path="res://prefabs/items/computer.tscn" id="8_8bldt"]
 [ext_resource type="ArrayMesh" uid="uid://8ui3yld44kfh" path="res://prefabs/mesh/fnat_fan.res" id="8_cqscb"]
 [ext_resource type="ArrayMesh" uid="uid://dbilnjomt5skk" path="res://prefabs/mesh/fnat_fan_stator.res" id="9_wu68s"]
 [ext_resource type="ArrayMesh" uid="uid://bn21rv0om6i1p" path="res://prefabs/mesh/fnat_fan_rotor.res" id="10_1iu06"]
@@ -205,6 +206,7 @@ outline_color = Color(0, 0, 0, 1)
 shadow_size = 0
 
 [node name="dinner" type="Node3D" unique_id=1048926009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0, 0)
 
 [node name="sit" type="StaticBody3D" parent="." unique_id=122033717]
 
@@ -385,14 +387,15 @@ type = 3
 
 [node name="pc" parent="office" unique_id=100809850 instance=ExtResource("13_5gqil")]
 transform = Transform3D(0.878279, 0, -0.47814855, 0, 1, 0, 0.47814855, 0, 0.878279, -4.3579025, 0.8022531, -0.89338875)
+visible = false
 
 [node name="mesh" parent="office/pc/screen" parent_id_path=PackedInt32Array(100809850, 1479514998) index="1" unique_id=630072916]
 mesh = SubResource("PlaneMesh_wynce")
 
-[node name="h_slider" parent="office/pc/screen/sub/ui/garbage_drop/background/texture_rect/settings/control/slider/grid_container/label" parent_id_path=PackedInt32Array(100809850, 927469561, 1443724579) index="0" unique_id=158666464]
+[node name="h_slider" parent="office/pc/screen/sub/ui/garbage_drop/background/texture_rect/settings/control/slider/grid_container/label" parent_id_path=PackedInt32Array(100809850, 1500083873, 1443724579) index="0" unique_id=158666464]
 theme_override_icons/grabber = SubResource("ViewportTexture_vru63")
 
-[node name="cam" parent="office/pc/screen/sub/ui" parent_id_path=PackedInt32Array(100809850, 927469561) index="2" unique_id=1858130358]
+[node name="cam" parent="office/pc/screen/sub/ui" parent_id_path=PackedInt32Array(100809850, 1500083873) index="2" unique_id=1858130358]
 texture = SubResource("ViewportTexture_eych4")
 
 [node name="minimap" type="SubViewport" parent="office" unique_id=665738552]
@@ -412,12 +415,15 @@ environment = SubResource("Environment_i3wxa")
 projection = 1
 size = 50.0
 
+[node name="kompukter" parent="office" unique_id=2127463304 instance=ExtResource("8_8bldt")]
+transform = Transform3D(0.39522552, 0, -0.21516684, 0, 0.45, 0, 0.21516684, 0, 0.39522552, -4.3579025, 0.7569053, -0.89338875)
+
 [node name="graybox" parent="." unique_id=220097242 instance=ExtResource("1_5vewt")]
+visible = false
 
 [node name="floor" parent="." unique_id=1593841677 instance=ExtResource("2_dlk3p")]
 
 [node name="walls" parent="." unique_id=612163423 instance=ExtResource("3_v2c4p")]
-visible = false
 
 [node name="stage" type="Node3D" parent="." unique_id=1356305603]
 
@@ -669,7 +675,7 @@ spot_angle_attenuation = 0.8
 
 [node name="cast" type="RayCast3D" parent="guard" unique_id=2022820847]
 transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0)
-target_position = Vector3(0, 0, -1)
+target_position = Vector3(0, 0, -5)
 collision_mask = 15
 
 [node name="omni" type="OmniLight3D" parent="guard" unique_id=1216742005]

@@ -1,12 +1,25 @@
 extends CanvasLayer
 class_name fnat_console
 
-@onready var output : RichTextLabel = $panel/output
-@onready var input : LineEdit = $panel/input
+# debug
+@onready var output_debug : RichTextLabel = $panel/debug/output
+@onready var output : RichTextLabel = $panel/main/output
+# main
+@onready var input : LineEdit = $panel/main/input
 @export var last_command : String
 @export var last_commands : Array[String]
 @export var selected_command : int = -1
+# misc
 @onready var ui : Control = $ui
+
+func debug(type : String, to_log : String) : 
+	if arc.save.nbt.get("debug", false) != true : return
+	match type :
+		"print" : print(to_log)
+		"warning" : push_warning(to_log)
+		"error" : push_error(to_log)
+	output_debug.text += "\n" + type + " >>> " + to_log
+	pass
 
 func print_output(data : String, colir : String = "") :
 	if colir != "" : output.text += "\n" + "[color=" + colir + "]" + data + "[/color]"
@@ -47,9 +60,23 @@ func _on_input_text_submitted(new_text: String) -> void:
 			print_output("{crash}")
 			#print_output("{gaben} - get 9999 money")
 			#print_output("{forgor} - used promo")
+		"debug" :
+			var boolean : String = comm.get(1)
+			arc.save.nbt.set("debug", boolean == "true")
+			output_debug.text = arc.nbt.get("ver") + " debug_mode"
+			match arc.save.nbt.get("debug", false) :
+				false :
+					$panel/tabs.visible = false
+					$panel/debug.visible = false
+					$panel/main.visible = true
+				true :
+					$panel/tabs.visible = true
+					$panel/debug.visible = true
+					$panel/main.visible = false
 
+		#"settings" :
+			#var change = com
 		"t" :
-
 			var anim : fnat_animatronic = get_node("/root/main/" + comm[1])
 			if anim != null : 
 				anim.toss_roll(0)
@@ -125,14 +152,6 @@ func _on_input_text_submitted(new_text: String) -> void:
 			var value : String = comm.get(1)
 			print_output(tr(value))
 		"fl" : arc.user.flashlight_loss_factor = 0
-		#"help" :
-			#match arc.night.start_night :
-				#1 : arc.user.source["call"].stream = load("res://resources/sounds/ambient/calls/" + arc.save.lange + "/console1.ogg")
-				#2 : arc.user.source["call"].stream = load("res://resources/sounds/ambient/calls/" + arc.save.lange + "/console2.ogg")
-			##arc.user.source["call"].play()
-		#"commands" : OS.crash("")
-		"forgor" : 
-			arc.save.promo_used = []
 		"gaben" :
 			arc_event.funny_screamer({"scream" = "res://pics/screamers/gaben.jpg", 
 			"audio" = "user/gaben", "type" = "image"})
@@ -219,7 +238,11 @@ func _on_input_text_submitted(new_text: String) -> void:
 	
 func _ready() -> void:
 	$panel.visible = false
+	$panel/debug.visible = false
+	$panel/main.visible = false
+	$panel/tabs.visible = false
 	output.text = arc.nbt["ver"]
+	output_debug.text = arc.nbt.get("ver") + " debug_mode"
 
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("console") : show_hide()
@@ -239,6 +262,14 @@ func _process(delta: float) -> void:
 
 func show_hide() :
 	get_node("panel").visible = !get_node("panel").visible
+	if arc.save.nbt.get("debug", false) :
+		$panel/debug.visible = true
+		$panel/tabs.visible = true
+		$panel/main.visible = false
+	else : 
+		$panel/main.visible = true
+		$panel/debug.visible = false
+		$panel/tabs.visible = false
 	if get_node("panel").visible == true :
 		input.grab_focus()
 		input.caret_column = 57

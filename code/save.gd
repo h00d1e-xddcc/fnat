@@ -15,6 +15,7 @@ class_name fnat_save
 	"coins" = 0,
 	"gems" = 0,
 	"kasane" = ["gibus"],
+	"debug" = false
 	
 }
 

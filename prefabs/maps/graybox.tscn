@@ -129,7 +129,7 @@ size = Vector3(0.5, 3, 3)
 size = Vector3(0.5, 3, 5.5)
 
 [sub_resource type="BoxMesh" id="BoxMesh_or5tk"]
-size = Vector3(0.5, 3, 7.5)
+size = Vector3(0.5, 3, 8)
 
 [sub_resource type="BoxMesh" id="BoxMesh_5fcag"]
 size = Vector3(0.5, 3, 1)
@@ -589,7 +589,7 @@ mesh = SubResource("BoxMesh_uxyqf")
 surface_material_override/0 = SubResource("StandardMaterial3D_i3wxa")
 
 [node name="mesh_instance_3d_24" type="MeshInstance3D" parent="." unique_id=547024461]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.25, 1.5, -6.25)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.25, 1.5, -6.5)
 mesh = SubResource("BoxMesh_or5tk")
 surface_material_override/0 = SubResource("StandardMaterial3D_i3wxa")
 

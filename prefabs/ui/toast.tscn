@@ -2,7 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://bbt5ts06oyjmv" path="res://pics/ui/popup.png" id="1_jockh"]
 [ext_resource type="Texture2D" uid="uid://cbe2gwbq8mixn" path="res://pics/entity/fatass.png" id="2_gyuvk"]
-[ext_resource type="Script" uid="uid://d1gf6nguxjr3n" path="res://code/toast.gd" id="3_gyuvk"]
 [ext_resource type="FontFile" uid="uid://cn2qpv2hkrmvl" path="res://resources/PressStart2P.ttf" id="3_shwl1"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_67nhv"]
@@ -24,7 +23,6 @@ offset_transform_enabled = true
 offset_transform_visual_only = false
 texture = ExtResource("1_jockh")
 expand_mode = 1
-script = ExtResource("3_gyuvk")
 
 [node name="background" type="ColorRect" parent="." unique_id=2036735104]
 layout_mode = 1

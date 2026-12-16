@@ -129,26 +129,6 @@ func INPUT() :
 			if Input.is_action_just_pressed("cam") : arc.screen._on_cam_pressed()
 			#if Input.is_action_just_pressed("garbage") : arc.screen._on_garbage_pressed()
 
-func _input(event):
-	print(1)
-	if event.is_action_pressed("ui_cancel"): get_tree().quit()
-	print(2)
-	if Input.is_action_just_pressed("light") and interaction:
-		print("light_pressed")
-		interaction.set_select(false)
-		interaction = null
-		set_physics_process(true)
-	elif event.is_action_pressed("light") and cast.is_colliding():
-		print("elif")
-		var collider = cast.get_collider()
-		interaction = collider
-		
-		if collider is fnat_screen:
-			cast.get_collider().set_select(true)
-			set_physics_process(false)
-			print("screen")
-	print("end")
-
 func input_pc(event) :
 	if action != action_type.PC or arc.spotlight.visible == false : return
 	if interaction :
