@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://h3riqud7buep"
-path="res://.godot/imported/tex_grime_crack_0013_14.png-ae3210bc19807ee2ed6a47d1c64ed368.ctex"
+path="res://.godot/imported/tex_grime_crack_0013_14.png-115167019a557abb3efde05080f7066a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://pics/grime/cracks/tex_grime_crack_0013_14.png"
-dest_files=["res://.godot/imported/tex_grime_crack_0013_14.png-ae3210bc19807ee2ed6a47d1c64ed368.ctex"]
+source_file="res://pics/decales/cracks/tex_grime_crack_0013_14.png"
+dest_files=["res://.godot/imported/tex_grime_crack_0013_14.png-115167019a557abb3efde05080f7066a.ctex"]
 
 [params]
 

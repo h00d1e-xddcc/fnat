@@ -395,6 +395,9 @@ mesh = SubResource("PlaneMesh_wynce")
 [node name="h_slider" parent="office/pc/screen/sub/ui/garbage_drop/background/texture_rect/settings/control/slider/grid_container/label" parent_id_path=PackedInt32Array(100809850, 1500083873, 1443724579) index="0" unique_id=158666464]
 theme_override_icons/grabber = SubResource("ViewportTexture_vru63")
 
+[node name="_promo" parent="office/pc/screen/sub/ui/garbage_drop" parent_id_path=PackedInt32Array(100809850, 1500083873, 703224090) index="3" unique_id=1325201480]
+icon = null
+
 [node name="cam" parent="office/pc/screen/sub/ui" parent_id_path=PackedInt32Array(100809850, 1500083873) index="2" unique_id=1858130358]
 texture = SubResource("ViewportTexture_eych4")
 
