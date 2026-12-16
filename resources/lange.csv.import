@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://d1812ygoo3s7o"
+
+[deps]
+
+files=["res://resources/lange.russian.translation", "res://resources/lange.english.translation", "res://resources/lange.wussian.translation", "res://resources/lange.engliw.translation"]
+
+source_file="res://resources/lange.csv"
+dest_files=["res://resources/lange.russian.translation", "res://resources/lange.english.translation", "res://resources/lange.wussian.translation", "res://resources/lange.engliw.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

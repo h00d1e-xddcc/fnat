@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cdeli605e43u6"
+path="res://.godot/imported/Teto (2).wav-199910be3b11f75b3e29fe9429d34137.sample"
+
+[deps]
+
+source_file="res://audio/sort/Teto (2).wav"
+dest_files=["res://.godot/imported/Teto (2).wav-199910be3b11f75b3e29fe9429d34137.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

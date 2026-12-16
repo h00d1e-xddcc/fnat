@@ -1,0 +1,130 @@
+{
+	"categories": [
+		{
+			"uuid": "c17fabe3-8cee-4704-a9b8-831b695ce75c",
+			"title": "reflection",
+			"color": "569eff"
+		},
+		{
+			"uuid": "969d723e-d2c3-47f1-b565-082cccf9df52",
+			"title": "done",
+			"color": "e7e7e7"
+		},
+		{
+			"uuid": "95686080-b83c-479d-b691-55683f5acac9",
+			"title": "in this version",
+			"color": "ff8800"
+		},
+		{
+			"uuid": "6bca8cab-90d0-46b1-826b-27f66add392f",
+			"title": "other version",
+			"color": "e74e5f"
+		},
+		{
+			"uuid": "f4475b69-8a97-46f2-9d23-a895f849c64e",
+			"title": "current task",
+			"color": "280a28"
+		}
+	],
+	"stages": [
+		{
+			"uuid": "9eed2b1b-924a-4e5e-a112-ca23148dc49c",
+			"title": "Todo",
+			"tasks": [
+				"5267621c-4d3d-48e4-aa4e-2c5028d98c87",
+				"de63bc0a-e14c-4df1-b7c1-703792e66cfc",
+				"42ed4fc0-4729-4c2b-a719-624ef4c7b35a"
+			]
+		},
+		{
+			"uuid": "d4a1ccb6-2ee0-4cf8-8974-4e4d8fccecf9",
+			"title": "Doing",
+			"tasks": [
+				"45f39875-f684-40f9-9caa-7d2564e56b0e",
+				"4bce1dcb-9471-4b37-8570-11482d94d9bf"
+			]
+		}
+	],
+	"tasks": [
+		{
+			"uuid": "42ed4fc0-4729-4c2b-a719-624ef4c7b35a",
+			"title": "chimera's statemode",
+			"description": "",
+			"category": "6bca8cab-90d0-46b1-826b-27f66add392f",
+			"steps": [
+				{
+					"details": "just walks around",
+					"done": false
+				},
+				{
+					"details": "hunting",
+					"done": false
+				}
+			]
+		},
+		{
+			"uuid": "5267621c-4d3d-48e4-aa4e-2c5028d98c87",
+			"title": "трансляция звуков из камеры",
+			"description": "в душе не чаю как это сделать, так что отложу на потом. Не, ну есть предположения как это делать, но пожалуй все таки сейчас лучше на другом сосредаточится",
+			"category": "6bca8cab-90d0-46b1-826b-27f66add392f",
+			"steps": [
+				{
+					"details": "",
+					"done": false
+				}
+			]
+		},
+		{
+			"uuid": "9b18d48a-9ae5-45bf-baaf-7754bf36cd99",
+			"title": "про предметы",
+			"description": "по лору,\nхимера, она же динозавр с переферийным зрением, так пусть ее предметом будет микрофон, аля издает звуки, таким образом ориентируется в пространстве, почему бы и нет? зачем я пишу этот текст?\n\nшум, ну тут очевидно, электрогитару в руки и в перед\n\nвот с занудой по тяжелее. Дать ей телефон? как-то слишком просто. Может ноут сразу дать? Кстати ака вариант да.\n\nТак, а что с медведем? Просто дать ей большую морковку это слишком просто и тупо. Ладно отложу этот вопрос на потом",
+			"category": "c17fabe3-8cee-4704-a9b8-831b695ce75c",
+			"steps": []
+		},
+		{
+			"uuid": "de63bc0a-e14c-4df1-b7c1-703792e66cfc",
+			"title": "когда химера заходит",
+			"description": "",
+			"category": "6bca8cab-90d0-46b1-826b-27f66add392f",
+			"steps": []
+		},
+		{
+			"uuid": "45f39875-f684-40f9-9caa-7d2564e56b0e",
+			"title": "ориентир на шумы",
+			"description": "",
+			"category": "95686080-b83c-479d-b691-55683f5acac9",
+			"steps": []
+		},
+		{
+			"uuid": "2b9fd5e9-77ee-42df-92f4-45a97c00ff9e",
+			"title": "эмбиент",
+			"description": "ля башка не барит, кароче сделать так чтобы просто пауза на эмбиантах ставилась",
+			"category": "95686080-b83c-479d-b691-55683f5acac9",
+			"steps": []
+		},
+		{
+			"uuid": "87474110-5be6-4e53-ab10-73fe4b8d53a8",
+			"title": "проблемы с кам интерапшен",
+			"description": "",
+			"category": "95686080-b83c-479d-b691-55683f5acac9",
+			"steps": []
+		},
+		{
+			"uuid": "4bce1dcb-9471-4b37-8570-11482d94d9bf",
+			"title": "poof()",
+			"description": "",
+			"category": "969d723e-d2c3-47f1-b565-082cccf9df52",
+			"steps": []
+		}
+	],
+	"layout": {
+		"columns": [
+			[
+				"9eed2b1b-924a-4e5e-a112-ca23148dc49c"
+			],
+			[
+				"d4a1ccb6-2ee0-4cf8-8974-4e4d8fccecf9"
+			]
+		]
+	}
+}

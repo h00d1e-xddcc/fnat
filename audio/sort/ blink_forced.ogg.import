@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://blkysckjio2ir"
+path="res://.godot/imported/ blink_forced.ogg-336cf4d28515a475fd66e4cd6d1c3373.oggvorbisstr"
+
+[deps]
+
+source_file="res://audio/sort/ blink_forced.ogg"
+dest_files=["res://.godot/imported/ blink_forced.ogg-336cf4d28515a475fd66e4cd6d1c3373.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

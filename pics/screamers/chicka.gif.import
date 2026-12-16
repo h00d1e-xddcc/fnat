@@ -1,0 +1,16 @@
+[remap]
+
+importer="texture_gif"
+importer_version=2
+type="GIFTexture"
+uid="uid://dvj23f7wrudxr"
+path="res://.godot/imported/chicka.gif-3c93a25eb7b8c528d5127ec99377c08b.res"
+
+[deps]
+
+source_file="res://pics/screamers/chicka.gif"
+dest_files=["res://.godot/imported/chicka.gif-3c93a25eb7b8c528d5127ec99377c08b.res"]
+
+[params]
+
+storage/compress=true

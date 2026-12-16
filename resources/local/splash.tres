@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="fnat_lange" format=3 uid="uid://bihcavwjmwq18"]
+
+[ext_resource type="Script" uid="uid://bqpuiajyynyh5" path="res://code/language.gd" id="1_nw7i5"]
+
+[resource]
+script = ExtResource("1_nw7i5")
+dictionary = Dictionary[String, String]({
+"note68": "Static 56k dial\\n-up modem\\n noises",
+"note70": "Ugh! This isn't over!\\n A Kobold warrior\\n never forgets his\\n quarry!",
+"note71": "Seize forbidden\\n treasures. \\nSummon alien\\n gods. Feed on\\n your disciples",
+})
+metadata/_custom_type_script = "uid://bqpuiajyynyh5"

@@ -1,0 +1,16 @@
+[remap]
+
+importer="texture_gif"
+importer_version=2
+type="GIFTexture"
+uid="uid://ymlrmwgg1mvl"
+path="res://.godot/imported/mar.gif-883b93f8a39142bf5514d4196f8daae1.res"
+
+[deps]
+
+source_file="res://pics/screamers/mar.gif"
+dest_files=["res://.godot/imported/mar.gif-883b93f8a39142bf5514d4196f8daae1.res"]
+
+[params]
+
+storage/compress=true

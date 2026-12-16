@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cx6hgcqyr06fa"]
+
+[ext_resource type="Script" uid="uid://olwcy4iva8sd" path="res://code/arc_builder.gd" id="1_icjst"]
+
+[node name="s" type="Node" unique_id=550824096]
+script = ExtResource("1_icjst")
+selected = "kasane"

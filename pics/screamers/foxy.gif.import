@@ -1,0 +1,16 @@
+[remap]
+
+importer="texture_gif"
+importer_version=2
+type="GIFTexture"
+uid="uid://b8wqwpjp0jakk"
+path="res://.godot/imported/foxy.gif-d1345e1aea2b567328ed3b35dfd8c42d.res"
+
+[deps]
+
+source_file="res://pics/screamers/foxy.gif"
+dest_files=["res://.godot/imported/foxy.gif-d1345e1aea2b567328ed3b35dfd8c42d.res"]
+
+[params]
+
+storage/compress=true
